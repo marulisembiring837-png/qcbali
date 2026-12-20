@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import crypto from 'node:crypto';
 
 const SRC = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(SRC, '..');
@@ -33,6 +34,8 @@ const href = (from, fromLang, to, toLang = fromLang) => {
   return p.replace(/^\.\/(?=.)/, '');
 };
 const asset = (l, key, file) => up(l, key) + 'assets/' + file;
+const VER = {};
+const vasset = (l, key, file) => asset(l, key, file) + '?v=' + (VER[file] ??= crypto.createHash('sha1').update(fs.readFileSync(path.join(SRC, 'assets', file))).digest('hex').slice(0, 8));
 const abs = (l, key) => site.domain + '/' + langPrefix(l) + key;
 const waLink = t => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(t.common.waMessage)}`;
 const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.geoQuery)}`;
@@ -199,7 +202,7 @@ ${alternates}
 <link rel="icon" href="${asset(l, key, 'img/icon-192.png')}" sizes="192x192">
 <link rel="apple-touch-icon" href="${asset(l, key, 'img/icon-180.png')}">
 <link rel="preload" href="${asset(l, key, 'fonts/montserrat-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${asset(l, key, 'site.css')}">
+<link rel="stylesheet" href="${vasset(l, key, 'site.css')}">
 <script type="application/ld+json">${JSON.stringify(ldAll).replace(/</g, '\\u003c')}</script>
 ${pixel}
 </head>
@@ -235,7 +238,7 @@ ${body}
   <div class="wrap">${langMenu}</div>
   <div class="wrap foot-bottom"><p>© ${new Date().getFullYear()} ${esc(C.brand)}. ${esc(C.footer.rights)}</p></div>
 </footer>
-<script src="${asset(l, key, 'site.js')}" defer></script>
+<script src="${vasset(l, key, 'site.js')}" defer></script>
 </body>
 </html>
 `;
