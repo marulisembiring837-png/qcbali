@@ -253,7 +253,7 @@ svg{width:1.2em;height:1.2em;fill:currentColor;flex:none}
 .links{display:flex;flex-wrap:wrap;gap:8px 24px}
 @media (max-width:560px){.price-row{grid-template-columns:1fr;gap:4px;padding:14px 16px}.price{text-align:start}.price-head{display:none}}
 /* package comparison */
-.cmp-scroll{overflow-x:auto;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.cmp-scroll{position:relative;overflow-x:auto;background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
 .cmp{width:100%;min-width:860px;border-collapse:separate;border-spacing:0;font-size:.95rem}
 .cmp th,.cmp td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
 .cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
