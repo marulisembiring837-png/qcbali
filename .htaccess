@@ -22,6 +22,12 @@ RewriteRule ^(category|author|tag)/ / [R=301,L]
 RewriteRule ^(feed|comments/feed)/?$ / [R=301,L]
 RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-content|wp-includes|wp-json)(/.*)?$ - [G,L]
 
+# Automatic language: first visit to the home page goes to the visitor's browser language.
+# Search engines and anyone who picked a language (cookie "lang") are not redirected.
+RewriteCond %{HTTP_COOKIE} !(^|;\s*)lang= [NC]
+RewriteCond %{HTTP_USER_AGENT} !(bot|crawl|spider|slurp|facebookexternalhit|lighthouse) [NC]
+RewriteCond %{HTTP:Accept-Language} ^(fr|de|nl|it|es|pt|ru|uk|ar|zh|ja) [NC]
+RewriteRule ^$ /%1/ [R=302,L,NC]
 </IfModule>
 
 <IfModule mod_headers.c>
