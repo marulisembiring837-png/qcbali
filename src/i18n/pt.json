@@ -247,6 +247,148 @@
         "Pagamento em três fases: 30%, 60% e 10%."
       ],
       "priceLabel": "Preço"
+    },
+    "compare": {
+      "title": "Comparar pacotes",
+      "intro": "O que cada pacote inclui, lado a lado. Preços a partir de, em dólares americanos.",
+      "colFeature": "O que recebe",
+      "recommended": "Recomendado",
+      "link": "Comparar pacotes",
+      "freeName": "Avaliação de riscos gratuita",
+      "yes": "Incluído",
+      "no": "Não incluído",
+      "rows": [
+        {
+          "label": "Ideal para",
+          "cells": [
+            "Saber se precisa de ajuda",
+            "Antes de assinar um contrato",
+            "Uma verificação pontual de uma obra",
+            "Obras em curso com um empreiteiro",
+            "Proprietários no estrangeiro que querem controlo total"
+          ]
+        },
+        {
+          "label": "Resposta em um dia útil",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Revisão de projetos e especificações",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Revisão de orçamento e contrato",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Visitas à obra",
+          "cells": [
+            "n",
+            "n",
+            "1 ou 2",
+            "1 a 2 por semana",
+            "Conforme necessário"
+          ]
+        },
+        {
+          "label": "Verificação na obra da execução e da estrutura",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Verificação face aos projetos aprovados",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Relatório escrito",
+          "cells": [
+            "n",
+            "Lista de riscos",
+            "Relatório de auditoria",
+            "Após cada visita",
+            "Relatórios regulares"
+          ]
+        },
+        {
+          "label": "Progresso face ao cronograma e aos pagamentos",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Acompanhamento até os defeitos serem corrigidos",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Medições verificadas antes de pagar",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Representa-o junto do empreiteiro",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Revisão de alterações e trabalhos adicionais",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {

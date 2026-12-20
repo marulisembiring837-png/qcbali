@@ -247,6 +247,148 @@
         "Paiement en trois étapes : 30 %, 60 % et 10 %."
       ],
       "priceLabel": "Prix"
+    },
+    "compare": {
+      "title": "Comparer les formules",
+      "intro": "Ce que comprend chaque formule, côte à côte. Prix de départ en dollars américains.",
+      "colFeature": "Ce que vous obtenez",
+      "recommended": "Recommandé",
+      "link": "Comparer les formules",
+      "freeName": "Bilan de risques gratuit",
+      "yes": "Inclus",
+      "no": "Non inclus",
+      "rows": [
+        {
+          "label": "Idéal pour",
+          "cells": [
+            "Savoir si vous avez besoin d'aide",
+            "Avant de signer un contrat",
+            "Un contrôle ponctuel d'un chantier",
+            "Chantiers en cours avec un entrepreneur",
+            "Propriétaires à l'étranger qui veulent tout maîtriser"
+          ]
+        },
+        {
+          "label": "Réponse sous un jour ouvré",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Revue des plans et des spécifications",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Revue du devis et du contrat",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Visites de chantier",
+          "cells": [
+            "n",
+            "n",
+            "1 ou 2",
+            "1 à 2 par semaine",
+            "Selon les besoins"
+          ]
+        },
+        {
+          "label": "Contrôles sur site de la mise en œuvre et de la structure",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Vérification par rapport aux plans approuvés",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Rapport écrit",
+          "cells": [
+            "n",
+            "Liste des risques",
+            "Rapport d'audit",
+            "Après chaque visite",
+            "Rapports réguliers"
+          ]
+        },
+        {
+          "label": "Avancement par rapport au planning et aux paiements",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Suivi jusqu'à la correction des défauts",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Situations de travaux vérifiées avant paiement",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Vous représente auprès de l'entrepreneur",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Revue des modifications et avenants",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {

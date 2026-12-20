@@ -247,6 +247,148 @@
         "Pagamento in tre fasi: 30%, 60% e 10%."
       ],
       "priceLabel": "Prezzo"
+    },
+    "compare": {
+      "title": "Confronta i pacchetti",
+      "intro": "Cosa include ogni pacchetto, fianco a fianco. Prezzi di partenza in dollari USA.",
+      "colFeature": "Cosa ottieni",
+      "recommended": "Consigliato",
+      "link": "Confronta i pacchetti",
+      "freeName": "Verifica dei rischi gratuita",
+      "yes": "Incluso",
+      "no": "Non incluso",
+      "rows": [
+        {
+          "label": "Ideale per",
+          "cells": [
+            "Capire se ti serve aiuto",
+            "Prima di firmare un contratto",
+            "Un controllo una tantum di un cantiere",
+            "Cantieri in corso con un'impresa",
+            "Proprietari all'estero che vogliono il pieno controllo"
+          ]
+        },
+        {
+          "label": "Risposta entro un giorno lavorativo",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Revisione di disegni e specifiche",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Revisione di preventivo e contratto",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Visite in cantiere",
+          "cells": [
+            "n",
+            "n",
+            "1 o 2",
+            "Da 1 a 2 a settimana",
+            "Secondo necessità"
+          ]
+        },
+        {
+          "label": "Controlli in cantiere su esecuzione e struttura",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Verifica rispetto ai disegni approvati",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Rapporto scritto",
+          "cells": [
+            "n",
+            "Elenco dei rischi",
+            "Rapporto di audit",
+            "Dopo ogni visita",
+            "Rapporti regolari"
+          ]
+        },
+        {
+          "label": "Avanzamento rispetto a cronoprogramma e pagamenti",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Controllo fino alla correzione dei difetti",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Stati di avanzamento verificati prima del pagamento",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Ti rappresenta con l'impresa",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Revisione di modifiche e varianti",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {

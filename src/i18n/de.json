@@ -247,6 +247,148 @@
         "Zahlung in drei Etappen: 30 %, 60 % und 10 %."
       ],
       "priceLabel": "Preis"
+    },
+    "compare": {
+      "title": "Pakete vergleichen",
+      "intro": "Was jedes Paket enthält, direkt nebeneinander. Startpreise in US-Dollar.",
+      "colFeature": "Was Sie erhalten",
+      "recommended": "Empfohlen",
+      "link": "Pakete vergleichen",
+      "freeName": "Kostenloser Risiko-Check",
+      "yes": "Enthalten",
+      "no": "Nicht enthalten",
+      "rows": [
+        {
+          "label": "Ideal für",
+          "cells": [
+            "Klären, ob Sie Hilfe brauchen",
+            "Vor der Vertragsunterzeichnung",
+            "Einmalige Prüfung eines Baus",
+            "Laufende Bauprojekte mit Bauunternehmer",
+            "Eigentümer im Ausland, die volle Kontrolle wollen"
+          ]
+        },
+        {
+          "label": "Antwort innerhalb eines Werktags",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Prüfung von Plänen und Spezifikationen",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Prüfung von Angebot und Vertrag",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Baustellenbesuche",
+          "cells": [
+            "n",
+            "n",
+            "1 oder 2",
+            "1 bis 2 pro Woche",
+            "Nach Bedarf"
+          ]
+        },
+        {
+          "label": "Prüfung von Ausführung und Statik vor Ort",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Abgleich mit den genehmigten Plänen",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Schriftlicher Bericht",
+          "cells": [
+            "n",
+            "Risikoliste",
+            "Auditbericht",
+            "Nach jedem Besuch",
+            "Regelmäßige Berichte"
+          ]
+        },
+        {
+          "label": "Fortschritt im Vergleich zu Zeitplan und Zahlungen",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Nachverfolgung bis Mängel behoben sind",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Abschlagsrechnungen vor Zahlung geprüft",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Vertritt Sie gegenüber dem Bauunternehmer",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Prüfung von Änderungen und Nachträgen",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {

@@ -97,6 +97,27 @@ function pricingTable(t, l, key) {
     ${P.rows.map(r => `<div class="price-row" role="row"><div role="cell"><strong>${esc(r.name)}</strong><span>${esc(r.detail)}</span></div><div role="cell" class="price">${esc(r.price)}</div></div>`).join('')}
   </div>
   <ul class="price-notes">${P.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
+  ${key === 'services/' ? '' : `<p><a class="more" href="${href(key, l, 'services/')}#compare">${esc(t.services.compare.link)} ${icon.arrow}</a></p>`}
+  <div class="actions">${waBtn(t)}${emailLink(t, 'btn btn-outline')}</div>
+</div></section>`;
+}
+
+function compareTable(t, l, key) {
+  const S = t.services, C = S.compare;
+  const plans = [['free', C.freeName, S.pricing.rows[0].price, null], ['document-review'], ['project-audit'], ['independent-inspection'], ['construction-management']].map(([k, n, p]) => k === 'free' ? { k, name: n, price: p } : { k, name: S.items[k].name, price: S.items[k].price, url: href(key, l, 'services/' + k + '/') });
+  const REC = 3;
+  const cell = (v, i) => {
+    const cls = i === REC ? ' class="rec"' : '';
+    if (v === 'y') return `<td${cls}><span class="cmp-y" aria-hidden="true">${icon.check}</span><span class="sr">${esc(C.yes)}</span></td>`;
+    if (v === 'n') return `<td${cls}><span class="cmp-n" aria-hidden="true">–</span><span class="sr">${esc(C.no)}</span></td>`;
+    return `<td${cls}>${esc(v)}</td>`;
+  };
+  return `<section class="band" id="compare"><div class="wrap">
+  <div class="head-row"><div><h2>${esc(C.title)}</h2><p>${esc(C.intro)}</p></div></div>
+  <div class="cmp-scroll" tabindex="0" role="region" aria-label="${esc(C.title)}"><table class="cmp">
+    <thead><tr><th scope="col" class="cmp-feat">${esc(C.colFeature)}</th>${plans.map((p, i) => `<th scope="col"${i === REC ? ' class="rec"' : ''}>${i === REC ? `<span class="cmp-badge">${esc(C.recommended)}</span>` : ''}${p.url ? `<a href="${p.url}">${esc(p.name)}</a>` : esc(p.name)}<span class="cmp-price">${esc(p.price)}</span></th>`).join('')}</tr></thead>
+    <tbody>${C.rows.map((r, ri) => `<tr${ri === 0 ? ' class="cmp-best"' : ''}><th scope="row">${esc(r.label)}</th>${r.cells.map(cell).join('')}</tr>`).join('')}</tbody>
+  </table></div>
   <div class="actions">${waBtn(t)}${emailLink(t, 'btn btn-outline')}</div>
 </div></section>`;
 }
@@ -274,6 +295,7 @@ pages['services/'] = (t, l, key) => {
     const X = S.items[s];
     return `<article class="svc-row">${img(l, key, SVC_IMG[s], X.name, { sizes: '(max-width:900px) 100vw, 40vw' })}<div><h2><a href="${href(key, l, 'services/' + s + '/')}">${esc(X.name)}</a></h2><p class="lead">${esc(X.intro)}</p><p><strong>${esc(S.forTitle)}:</strong> ${esc(X.for)}</p><a class="btn btn-outline" href="${href(key, l, 'services/' + s + '/')}">${esc(t.common.learnMore)}</a></div></article>`;
   }).join('')}</div></section>
+${compareTable(t, l, key)}
 ${pricingTable(t, l, key)}
 ${testimonials(t)}
 ${ctaBand(t, l, key)}`;

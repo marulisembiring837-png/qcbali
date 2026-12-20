@@ -247,6 +247,148 @@
         "Payment in three stages: 30%, 60% and 10%."
       ],
       "priceLabel": "Price"
+    },
+    "compare": {
+      "title": "Compare packages",
+      "intro": "See what each package includes, side by side. Prices are starting prices in US dollars.",
+      "colFeature": "What you get",
+      "recommended": "Recommended",
+      "link": "Compare packages",
+      "freeName": "Free risk check",
+      "yes": "Included",
+      "no": "Not included",
+      "rows": [
+        {
+          "label": "Best for",
+          "cells": [
+            "Deciding if you need help",
+            "Before you sign a contract",
+            "A one-time check of a build",
+            "Ongoing builds with a contractor",
+            "Owners abroad who want full control"
+          ]
+        },
+        {
+          "label": "Reply within one working day",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Drawing and specification review",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Quotation and contract review",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Site visits",
+          "cells": [
+            "n",
+            "n",
+            "1 or 2",
+            "1 to 2 per week",
+            "As needed"
+          ]
+        },
+        {
+          "label": "On-site checks of workmanship and structure",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Checks against approved drawings",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Written report",
+          "cells": [
+            "n",
+            "Risk list",
+            "Audit report",
+            "After every visit",
+            "Regular reports"
+          ]
+        },
+        {
+          "label": "Progress versus schedule and payments",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Follow-up until defects are fixed",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Progress claims checked before you pay",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Represents you with the contractor",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Change and variation review",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {

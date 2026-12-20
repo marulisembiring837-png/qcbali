@@ -247,6 +247,148 @@
         "Betaling in drie fasen: 30%, 60% en 10%."
       ],
       "priceLabel": "Prijs"
+    },
+    "compare": {
+      "title": "Pakketten vergelijken",
+      "intro": "Wat elk pakket bevat, naast elkaar. Vanafprijzen in Amerikaanse dollars.",
+      "colFeature": "Wat u krijgt",
+      "recommended": "Aanbevolen",
+      "link": "Pakketten vergelijken",
+      "freeName": "Gratis risicocheck",
+      "yes": "Inbegrepen",
+      "no": "Niet inbegrepen",
+      "rows": [
+        {
+          "label": "Ideaal voor",
+          "cells": [
+            "Bepalen of u hulp nodig hebt",
+            "Voordat u een contract tekent",
+            "Eenmalige controle van een bouw",
+            "Lopende bouw met een aannemer",
+            "Eigenaren in het buitenland die volledige controle willen"
+          ]
+        },
+        {
+          "label": "Antwoord binnen één werkdag",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Controle van tekeningen en specificaties",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Controle van offerte en contract",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Bouwplaatsbezoeken",
+          "cells": [
+            "n",
+            "n",
+            "1 of 2",
+            "1 tot 2 per week",
+            "Naar behoefte"
+          ]
+        },
+        {
+          "label": "Controle van uitvoering en constructie ter plaatse",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Toetsing aan goedgekeurde tekeningen",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Schriftelijk rapport",
+          "cells": [
+            "n",
+            "Risicolijst",
+            "Auditrapport",
+            "Na elk bezoek",
+            "Regelmatige rapporten"
+          ]
+        },
+        {
+          "label": "Voortgang ten opzichte van planning en betalingen",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Opvolging tot gebreken zijn hersteld",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Termijnfacturen gecontroleerd vóór betaling",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Vertegenwoordigt u bij de aannemer",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Controle van wijzigingen en meerwerk",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {

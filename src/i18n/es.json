@@ -247,6 +247,148 @@
         "Pago en tres etapas: 30 %, 60 % y 10 %."
       ],
       "priceLabel": "Precio"
+    },
+    "compare": {
+      "title": "Comparar paquetes",
+      "intro": "Lo que incluye cada paquete, lado a lado. Precios desde, en dólares estadounidenses.",
+      "colFeature": "Lo que recibe",
+      "recommended": "Recomendado",
+      "link": "Comparar paquetes",
+      "freeName": "Revisión de riesgos gratuita",
+      "yes": "Incluido",
+      "no": "No incluido",
+      "rows": [
+        {
+          "label": "Ideal para",
+          "cells": [
+            "Saber si necesita ayuda",
+            "Antes de firmar un contrato",
+            "Una revisión puntual de una obra",
+            "Obras en curso con un contratista",
+            "Propietarios en el extranjero que quieren control total"
+          ]
+        },
+        {
+          "label": "Respuesta en un día laborable",
+          "cells": [
+            "y",
+            "y",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Revisión de planos y especificaciones",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Revisión de presupuesto y contrato",
+          "cells": [
+            "n",
+            "y",
+            "n",
+            "n",
+            "n"
+          ]
+        },
+        {
+          "label": "Visitas a obra",
+          "cells": [
+            "n",
+            "n",
+            "1 o 2",
+            "De 1 a 2 por semana",
+            "Según necesidad"
+          ]
+        },
+        {
+          "label": "Control en obra de la ejecución y la estructura",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Comprobación frente a los planos aprobados",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Informe escrito",
+          "cells": [
+            "n",
+            "Lista de riesgos",
+            "Informe de auditoría",
+            "Tras cada visita",
+            "Informes periódicos"
+          ]
+        },
+        {
+          "label": "Avance frente al calendario y los pagos",
+          "cells": [
+            "n",
+            "n",
+            "y",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Seguimiento hasta corregir los defectos",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "y",
+            "y"
+          ]
+        },
+        {
+          "label": "Certificaciones de obra revisadas antes de pagar",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Le representa ante el contratista",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        },
+        {
+          "label": "Revisión de cambios y modificaciones",
+          "cells": [
+            "n",
+            "n",
+            "n",
+            "n",
+            "y"
+          ]
+        }
+      ]
     }
   },
   "how": {
