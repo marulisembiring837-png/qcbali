@@ -19,7 +19,8 @@
       "about": "About",
       "gallery": "Site gallery",
       "faq": "FAQ",
-      "contact": "Contact"
+      "contact": "Contact",
+      "pricing": "Prices"
     },
     "ctaPrimary": "Get a free project risk check",
     "ctaShort": "Free consultation",
@@ -133,7 +134,8 @@
           "Written report with issues, risks and recommended actions",
           "Follow-up to confirm that defects have been corrected"
         ],
-        "for": "Owners and investors who have a contractor and want independent proof that the work is done right."
+        "for": "Owners and investors who have a contractor and want independent proof that the work is done right.",
+        "price": "From USD 550 / month"
       },
       "construction-management": {
         "name": "Construction Management",
@@ -149,7 +151,8 @@
           "Change request and variation review",
           "Regular progress report and video calls with you"
         ],
-        "for": "Overseas owners who want one trusted person to manage the build on their behalf."
+        "for": "Overseas owners who want one trusted person to manage the build on their behalf.",
+        "price": "From USD 1,200 / month"
       },
       "document-review": {
         "name": "Document Review",
@@ -165,7 +168,8 @@
           "List of risks, gaps and questions for the contractor",
           "Call to walk you through the findings"
         ],
-        "for": "Owners before signing with a contractor, or when costs and scope are unclear."
+        "for": "Owners before signing with a contractor, or when costs and scope are unclear.",
+        "price": "From USD 200"
       },
       "project-audit": {
         "name": "Project Audit (1 or 2 visits)",
@@ -181,8 +185,68 @@
           "Written audit report with priorities",
           "Recommendation on next steps"
         ],
-        "for": "Projects already under construction, buyers of an unfinished property, or owners who want a second opinion."
+        "for": "Projects already under construction, buyers of an unfinished property, or owners who want a second opinion.",
+        "price": "From USD 250"
       }
+    },
+    "pricing": {
+      "title": "Prices",
+      "intro": "Clear starting prices in US dollars. Your final quote depends on the size, stage and location of your project and is confirmed in writing before we start.",
+      "colService": "Service",
+      "colPrice": "Price",
+      "rows": [
+        {
+          "name": "Free project risk check",
+          "detail": "First opinion on your photos and documents within one working day",
+          "price": "Free"
+        },
+        {
+          "name": "Project Audit, 1 visit",
+          "detail": "Villa under 200 m²",
+          "price": "From USD 250"
+        },
+        {
+          "name": "Project Audit, 1 visit",
+          "detail": "Villa 200 to 400 m²",
+          "price": "From USD 350"
+        },
+        {
+          "name": "Project Audit, 1 visit",
+          "detail": "Luxury villa or over 400 m²",
+          "price": "From USD 550"
+        },
+        {
+          "name": "Project Audit, 2 visits",
+          "detail": "1-visit price plus 50%",
+          "price": "From USD 375"
+        },
+        {
+          "name": "Document Review",
+          "detail": "Drawings, specifications, quotation and contract",
+          "price": "From USD 200"
+        },
+        {
+          "name": "Independent Inspector",
+          "detail": "1 site visit per week, with a report after each visit",
+          "price": "From USD 550 / month"
+        },
+        {
+          "name": "Independent Inspector",
+          "detail": "2 site visits per week, with a report after each visit",
+          "price": "From USD 950 / month"
+        },
+        {
+          "name": "Construction Management",
+          "detail": "Owner's representative, custom quote",
+          "price": "From USD 1,200 / month"
+        }
+      ],
+      "notes": [
+        "Prices are starting prices. The final quote depends on building size, construction stage and location.",
+        "Travel surcharge of USD 25 per visit for sites more than 60 minutes from Jimbaran.",
+        "Payment in three stages: 30%, 60% and 10%."
+      ],
+      "priceLabel": "Price"
     }
   },
   "how": {

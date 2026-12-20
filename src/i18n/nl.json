@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "lang": "nl",
+    "name": "Nederlands",
+    "dir": "ltr",
+    "ogLocale": "nl_NL"
+  },
+  "common": {
+    "brand": "Novma QC Independent Bali",
+    "brandShort": "Novma QC",
+    "tagline": "Onafhankelijke kwaliteitscontrole en bouwinspectie op Bali",
+    "skip": "Naar de inhoud",
+    "menu": "Menu",
+    "close": "Sluiten",
+    "nav": {
+      "home": "Home",
+      "services": "Diensten",
+      "how": "Werkwijze",
+      "about": "Over ons",
+      "gallery": "Bouwplaatsgalerij",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "pricing": "Prijzen"
+    },
+    "ctaPrimary": "Vraag een gratis risicocheck van uw project aan",
+    "ctaShort": "Gratis advies",
+    "ctaWhatsapp": "Chat via WhatsApp",
+    "ctaEmail": "Mail ons",
+    "ctaCall": "Bellen",
+    "learnMore": "Meer informatie",
+    "allServices": "Alle diensten",
+    "breadcrumbHome": "Home",
+    "waMessage": "Hallo Novma QC, ik wil graag een gratis risicocheck voor mijn bouwproject op Bali.",
+    "emailSubject": "Gratis risicocheck van mijn project",
+    "emailBody": "Hallo Novma QC,\n\nLocatie van het project:\nType gebouw (villa, woning, guesthouse...):\nHuidige fase (ontwerp / niet gestart / in aanbouw / afwerking):\nTekeningen of contract beschikbaar (ja/nee):\nMijn grootste zorg:\n\nBedankt.",
+    "footer": {
+      "about": "Novma QC Independent Bali werkt voor eigenaren en buitenlandse investeerders, niet voor aannemers. We inspecteren, controleren en rapporteren wat er echt op uw bouwplaats wordt gebouwd, zodat u op basis van feiten kunt beslissen.",
+      "explore": "Ontdekken",
+      "servicesTitle": "Diensten",
+      "contactTitle": "Contact",
+      "languages": "Talen",
+      "rights": "Alle rechten voorbehouden."
+    },
+    "cta": {
+      "title": "Ligt uw project op koers? Ontdek het voordat het u geld kost.",
+      "text": "Stuur ons de locatie van uw project, de huidige fase en een paar foto's of tekeningen. Binnen één werkdag krijgt u een gratis eerste oordeel over de belangrijkste risico's en wat u daarna moet laten controleren. Vrijblijvend.",
+      "note": "We antwoorden in het Engels. Berichten in het Nederlands zijn welkom."
+    },
+    "testimonials": {
+      "title": "Wat klanten zeggen",
+      "sampleBadge": "Voorbeeldreview: vervang deze vóór de lancering door een echte klantreview",
+      "items": [
+        {
+          "quote": "Ik woon in Melbourne en bouwde een villa met drie slaapkamers in Canggu. De wekelijkse rapporten met foto's lieten precies zien wat er gebeurde, en ze ontdekten een wapeningsprobleem voordat de vloer werd gestort.",
+          "name": "Daniel R.",
+          "role": "Villa-eigenaar, Canggu"
+        },
+        {
+          "quote": "Hun documentcontrole vond hiaten in ons contract en in de specificatie van het zwembad. Dat vóór ondertekening oplossen heeft ons later veel discussie met de aannemer bespaard.",
+          "name": "Sophie M.",
+          "role": "Investeerder, Uluwatu"
+        },
+        {
+          "quote": "Duidelijk, eerlijk en onafhankelijk. Ze vertelden wat goed was en wat niet, met foto's en metingen, en kozen nooit de kant van de aannemer.",
+          "name": "Marco & Elena T.",
+          "role": "Eigenaren guesthouse, Ubud"
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Onafhankelijke kwaliteitscontrole en bouwinspectie op Bali",
+    "description": "Novma QC Independent Bali: onafhankelijke bouwinspectie, kwaliteitscontrole en vertegenwoordiging van de opdrachtgever voor villa- en vastgoedinvesteerders op Bali. Fotorapporten, geen banden met aannemers.",
+    "heroKicker": "Onafhankelijke kwaliteitscontrole op Bali",
+    "heroTitle": "Uw ogen op de bouwplaats op Bali, alleen in uw belang",
+    "heroText": "We inspecteren de bouw van uw villa of vastgoed, toetsen die aan de tekeningen en het contract en sturen u duidelijke fotorapporten, zodat problemen worden opgelost voordat ze in het beton verdwijnen.",
+    "heroSecondary": "Bekijk onze diensten",
+    "trust": [
+      "Onafhankelijk van aannemers en projectontwikkelaars",
+      "Regelmatige bezoeken en gedateerde fotorapporten",
+      "Rapporten in het Engels",
+      "Gevestigd in Jimbaran, actief op heel Bali"
+    ],
+    "problemTitle": "Wat er gebeurt als niemand de aannemer controleert",
+    "problemText": "Wie vanuit het buitenland op Bali bouwt, moet vertrouwen op de rapporten van de aannemer zelf. Zonder onafhankelijke controle worden deze problemen vaak te laat ontdekt, wanneer herstel betekent: slopen en opnieuw bouwen.",
+    "problems": [
+      {
+        "title": "Materialen onder de specificatie",
+        "text": "Dunnere wapening, zwakker beton of goedkopere materialen dan afgesproken, verborgen in de constructie."
+      },
+      {
+        "title": "Werk wijkt af van de tekeningen",
+        "text": "Verkeerde maten, hoogtes of indelingen, zoals een trap die te steil is voor dagelijks gebruik."
+      },
+      {
+        "title": "Vertragingen en budgetoverschrijdingen",
+        "text": "Voortgangsmeldingen en betalingsverzoeken die niet kloppen met wat er echt op de bouwplaats staat."
+      },
+      {
+        "title": "Kostbaar herstelwerk",
+        "text": "Gebreken die pas bij oplevering worden ontdekt, kosten veel meer dan gebreken die tijdens de bouw worden gevonden."
+      }
+    ],
+    "problemNote": "Huiseigenaren op Bali delen zulke verhalen regelmatig op sociale media. Onafhankelijke kwaliteitscontrole voorkomt dat u er een van wordt.",
+    "servicesTitle": "Onze diensten",
+    "servicesText": "Kies het niveau van toezicht dat bij uw project past, van één auditbezoek tot volledig bouwmanagement.",
+    "whyTitle": "Waarom eigenaren voor Novma QC kiezen",
+    "stepsTitle": "Onze werkwijze",
+    "stepsText": "Een helder proces van eerste gesprek tot eindrapport.",
+    "galleryTitle": "Uit onze recente inspecties",
+    "galleryText": "Echte foto's van projecten die we op Bali volgen: wapeningscontroles, betontesten, bekisting en afwerking.",
+    "galleryLink": "Open de galerij"
+  },
+  "services": {
+    "title": "Bouwinspectie en kwaliteitscontrole op Bali",
+    "description": "Onafhankelijke inspectie, bouwmanagement, documentcontrole en projectaudits voor villa's en vastgoedprojecten op Bali. Kwaliteitscontrole namens de eigenaar met fotorapporten.",
+    "heading": "Diensten voor eigenaren en investeerders",
+    "intro": "Elke dienst voeren we uit aan uw kant van de tafel. We bouwen niet, verkopen geen materialen en ontvangen geen commissie van aannemers. Onze enige taak is u de waarheid over uw project te vertellen.",
+    "includedTitle": "Wat is inbegrepen",
+    "forTitle": "Ideaal voor",
+    "otherTitle": "Andere diensten",
+    "items": {
+      "independent-inspection": {
+        "name": "Onafhankelijke inspecteur",
+        "title": "Onafhankelijke bouwinspecteur op Bali",
+        "description": "Onafhankelijke bouwinspecties op Bali. We controleren uitvoering, materialen en naleving van de tekeningen voor villa-eigenaren en investeerders, met fotorapporten.",
+        "short": "Regelmatige inspecties op de bouwplaats die kwaliteit, uitvoering en naleving van goedgekeurde tekeningen en specificaties controleren.",
+        "intro": "Een onafhankelijke inspecteur bezoekt uw bouwplaats volgens een vast schema en toetst het werk aan de tekeningen, specificaties en het contract. Na elk bezoek krijgt u een objectief rapport met foto's, metingen en duidelijke aanbevelingen.",
+        "included": [
+          "Geplande bezoeken, wekelijks of om de twee weken",
+          "Controle van wapening, bekisting, beton, metselwerk, waterdichting en afwerking",
+          "Vergelijking met goedgekeurde tekeningen en specificaties",
+          "Gedateerde fotodocumentatie van elke belangrijke fase",
+          "Schriftelijk rapport met gebreken, risico's en aanbevolen acties",
+          "Nacontrole om te bevestigen dat gebreken zijn hersteld"
+        ],
+        "for": "Eigenaren en investeerders met een aannemer die onafhankelijk bewijs willen dat het werk goed wordt gedaan.",
+        "price": "Vanaf USD 550 / maand"
+      },
+      "construction-management": {
+        "name": "Bouwmanagement",
+        "title": "Bouwmanagement en vertegenwoordiging van de eigenaar op Bali",
+        "description": "Vertegenwoordiging van de eigenaar en bouwmanagement op Bali: we coördineren aannemers, bewaken voortgang, planning en budget en beschermen de belangen van de eigenaar op de bouwplaats.",
+        "short": "We vertegenwoordigen u op de bouwplaats, coördineren de aannemer en houden voortgang, kwaliteit, tijd en budget in lijn met uw doelen.",
+        "intro": "Als u niet op Bali kunt zijn, staan wij in uw plaats. We coördineren aannemer, adviseurs en leveranciers, volgen besluiten op en zorgen dat voortgang, kwaliteit, planning en betalingen overeenkomen met wat is afgesproken.",
+        "included": [
+          "Vertegenwoordiging van de eigenaar in overleg met de aannemer",
+          "Voortgangsbewaking ten opzichte van de planning",
+          "Controle van termijnfacturen voordat u betaalt",
+          "Kwaliteitsinspecties bij elke kritieke fase",
+          "Beoordeling van wijzigingen en meerwerk",
+          "Regelmatige voortgangsrapporten en videogesprekken met u"
+        ],
+        "for": "Eigenaren in het buitenland die één vertrouwd persoon willen die de bouw namens hen beheert.",
+        "price": "Vanaf USD 1.200 / maand"
+      },
+      "document-review": {
+        "name": "Documentcontrole",
+        "title": "Controle van bouwdocumenten en contracten op Bali",
+        "description": "Controle van bouwtekeningen, specificaties, begrotingen en contracten op Bali. Vind risico's, hiaten en onduidelijkheden voordat u tekent of bouwt.",
+        "short": "We controleren tekeningen, specificaties, offertes en contracten om risico's, hiaten en onduidelijkheden te vinden vóór of tijdens de bouw.",
+        "intro": "Veel problemen op de bouwplaats beginnen op papier: een ontbrekend detail, een vage specificatie of een contract dat niet regelt wie betaalt als er iets misgaat. We lezen uw documenten als een ingenieur en vertellen u wat u moet verduidelijken voordat het een geschil wordt.",
+        "included": [
+          "Controle van architectonische en constructieve tekeningen",
+          "Controle van specificaties en materiaalstaten",
+          "Controle van begroting en offertes",
+          "Controle van het bouwcontract vanuit de eigenaar",
+          "Lijst met risico's, hiaten en vragen voor de aannemer",
+          "Gesprek waarin we de bevindingen met u doornemen"
+        ],
+        "for": "Eigenaren vóór ondertekening met een aannemer, of wanneer kosten en omvang onduidelijk zijn.",
+        "price": "Vanaf USD 200"
+      },
+      "project-audit": {
+        "name": "Projectaudit (1 of 2 bezoeken)",
+        "title": "Audit van bouwprojecten op Bali (1 of 2 bezoeken)",
+        "description": "Eenmalige audit van een bouwproject op Bali: één of twee bezoeken om kwaliteit, voortgang en risico's te beoordelen, met schriftelijk rapport en deskundig advies.",
+        "short": "Een gerichte onafhankelijke beoordeling in één of twee bezoeken: kwaliteit, voortgang en risico's, gevolgd door deskundig advies.",
+        "intro": "Weet u niet zeker of uw project goed loopt? Een projectaudit geeft een eerlijke momentopname. In één of twee bezoeken beoordelen we de kwaliteit van het werk, vergelijken we de voortgang met planning en betalingen en zetten we de risico's op een rij waar u op moet handelen.",
+        "included": [
+          "Eén of twee bezoeken door onze inspecteur",
+          "Kwaliteitsbeoordeling van het zichtbare werk",
+          "Voortgang ten opzichte van planning en gedane betalingen",
+          "Fotodocumentatie van bevindingen",
+          "Schriftelijk auditrapport met prioriteiten",
+          "Advies over de volgende stappen"
+        ],
+        "for": "Projecten die al in aanbouw zijn, kopers van onafgewerkt vastgoed of eigenaren die een second opinion willen.",
+        "price": "Vanaf USD 250"
+      }
+    },
+    "pricing": {
+      "title": "Prijzen",
+      "intro": "Duidelijke vanafprijzen in Amerikaanse dollars. Uw definitieve offerte hangt af van de omvang, fase en locatie van uw project en wordt schriftelijk bevestigd voordat we beginnen.",
+      "colService": "Dienst",
+      "colPrice": "Prijs",
+      "rows": [
+        {
+          "name": "Gratis risicocheck van uw project",
+          "detail": "Eerste oordeel over uw foto's en documenten binnen één werkdag",
+          "price": "Gratis"
+        },
+        {
+          "name": "Projectaudit, 1 bezoek",
+          "detail": "Villa kleiner dan 200 m²",
+          "price": "Vanaf USD 250"
+        },
+        {
+          "name": "Projectaudit, 1 bezoek",
+          "detail": "Villa van 200 tot 400 m²",
+          "price": "Vanaf USD 350"
+        },
+        {
+          "name": "Projectaudit, 1 bezoek",
+          "detail": "Luxe villa of groter dan 400 m²",
+          "price": "Vanaf USD 550"
+        },
+        {
+          "name": "Projectaudit, 2 bezoeken",
+          "detail": "Prijs van 1 bezoek plus 50%",
+          "price": "Vanaf USD 375"
+        },
+        {
+          "name": "Documentcontrole",
+          "detail": "Tekeningen, specificaties, offerte en contract",
+          "price": "Vanaf USD 200"
+        },
+        {
+          "name": "Onafhankelijke inspecteur",
+          "detail": "1 bezoek per week, met een rapport na elk bezoek",
+          "price": "Vanaf USD 550 / maand"
+        },
+        {
+          "name": "Onafhankelijke inspecteur",
+          "detail": "2 bezoeken per week, met een rapport na elk bezoek",
+          "price": "Vanaf USD 950 / maand"
+        },
+        {
+          "name": "Bouwmanagement",
+          "detail": "Vertegenwoordiger van de eigenaar, offerte op maat",
+          "price": "Vanaf USD 1.200 / maand"
+        }
+      ],
+      "notes": [
+        "Alle prijzen zijn vanafprijzen. De definitieve offerte hangt af van de grootte van het gebouw, de bouwfase en de locatie.",
+        "Reistoeslag van USD 25 per bezoek voor bouwplaatsen op meer dan 60 minuten van Jimbaran.",
+        "Betaling in drie fasen: 30%, 60% en 10%."
+      ],
+      "priceLabel": "Prijs"
+    }
+  },
+  "how": {
+    "title": "Zo werkt ons bouwtoezicht",
+    "description": "Zo werkt Novma QC Independent Bali: gratis advies, pakketkeuze, documentcontrole, afstemmingsoverleg en regelmatig toezicht op de bouwplaats met fotorapporten.",
+    "heading": "Werkwijze",
+    "intro": "Een helder, gestructureerd proces dat u volledig zicht geeft op uw bouw, van het eerste gesprek tot het eindrapport.",
+    "steps": [
+      {
+        "title": "Gratis advies",
+        "text": "We bespreken uw project, de huidige fase en uw zorgen, online of op locatie. U krijgt ons eerste professionele oordeel en advies over het juiste niveau van toezicht."
+      },
+      {
+        "title": "Kies uw pakket",
+        "text": "U kiest de dienst en rapportagefrequentie die passen bij de omvang, complexiteit en fase van uw project. Omvang, bezoeken en rapportformaat worden schriftelijk vastgelegd."
+      },
+      {
+        "title": "Start en documenten",
+        "text": "U deelt tekeningen, specificaties, contract en planning. We bestuderen ze, zodat elke inspectie wordt getoetst aan wat u echt hebt afgesproken."
+      },
+      {
+        "title": "Afstemmingsoverleg",
+        "text": "We bepalen prioriteiten, wat in elke fase wordt gecontroleerd, hoe gebreken worden gemeld en hoe we met u en de aannemer communiceren."
+      },
+      {
+        "title": "Toezicht en rapporten",
+        "text": "Onze inspecteur bezoekt de bouwplaats volgens schema. Na elk bezoek ontvangt u een gestructureerd rapport met gedateerde foto's, bevindingen en aanbevolen acties."
+      }
+    ],
+    "reportsTitle": "Wat u in elk rapport ontvangt",
+    "reports": [
+      "Overzicht van de projectstatus",
+      "Beoordeling van kwaliteit en uitvoering",
+      "Momentopname van budget en planning",
+      "Gevonden risico's en afwijkingen",
+      "Gedateerde fotodocumentatie",
+      "Duidelijke aanbevelingen"
+    ],
+    "paymentTitle": "Eenvoudige betaling in fasen",
+    "paymentText": "Ons honorarium is verdeeld over drie fasen, zodat beide partijen beschermd zijn.",
+    "payments": [
+      {
+        "pct": "30%",
+        "title": "Dienstverleningsovereenkomst",
+        "text": "Bij ondertekening. Dekt coördinatie, documentcontrole, toezichtplan en inspectieschema."
+      },
+      {
+        "pct": "60%",
+        "title": "Toezichtfase",
+        "text": "Tijdens het actieve toezicht: inspecties, voortgangsbeoordeling, kwaliteitscontroles en rapporten."
+      },
+      {
+        "pct": "10%",
+        "title": "Eindfase",
+        "text": "Bij afronding van de afgesproken omvang, met eindrapport, evaluatie en vastlegging van de eindtoestand."
+      }
+    ]
+  },
+  "about": {
+    "title": "Over Novma QC Independent Bali",
+    "description": "Novma QC Independent Bali is een onafhankelijk bedrijf voor bouwkwaliteitscontrole in Jimbaran, Bali, opgericht door Maruli Sembiring, en werkt voor eigenaren en buitenlandse investeerders.",
+    "heading": "Onafhankelijk uit principe",
+    "intro": "Novma QC Independent Bali ondersteunt buitenlandse investeerders en eigenaren met onafhankelijk projecttoezicht, kwaliteitsborging en transparante bouwbewaking. We dichten de kloof tussen wat u verwacht en wat er wordt gebouwd.",
+    "storyTitle": "Waarom we bestaan",
+    "story": "Bouwen op Bali is een mooie investering, maar een aannemer aansturen vanuit een ander land is lastig. Rapporten komen van hetzelfde bedrijf dat het werk doet, en problemen worden vaak pas bij oplevering zichtbaar. We hebben Novma QC opgericht om eigenaren een eerlijke, technische kijk op hun project te geven, van iemand die niets te verbergen heeft.",
+    "independenceTitle": "Wat onafhankelijk voor ons betekent",
+    "independence": [
+      "We zijn niet verbonden aan een aannemer, ontwikkelaar of leverancier.",
+      "We ontvangen geen commissie of aanbrengvergoeding van wie we inspecteren.",
+      "We worden alleen door u, de eigenaar, betaald.",
+      "Onze rapporten zijn gebaseerd op feiten: foto's, metingen en documenten."
+    ],
+    "whyTitle": "Waarom voor ons kiezen",
+    "why": [
+      {
+        "title": "Gekwalificeerd team",
+        "text": "Inspecteurs met een achtergrond in civiele techniek en bouwervaring bij villa's en woonprojecten op Bali."
+      },
+      {
+        "title": "Echt onafhankelijk",
+        "text": "Geen banden met aannemers of ontwikkelaars, dus objectieve waarnemingen."
+      },
+      {
+        "title": "Focus op bouwkwaliteit",
+        "text": "We controleren de details die belangrijk zijn voor duurzaamheid: constructie, waterdichting en afwerking."
+      },
+      {
+        "title": "Transparante, eerlijke prijzen",
+        "text": "Een duidelijke omvang en vergoeding, schriftelijk vastgelegd voordat we beginnen. Geen verborgen kosten."
+      },
+      {
+        "title": "Vertegenwoordiger van de eigenaar",
+        "text": "We spreken namens u op de bouwplaats en volgen op tot problemen zijn opgelost."
+      },
+      {
+        "title": "Investeerdersvriendelijk",
+        "text": "Rapporten in het Engels, geschreven voor eigenaren die niet op Bali zijn en geen ingenieur zijn."
+      }
+    ],
+    "founderTitle": "Oprichter",
+    "founderName": "Maruli Sembiring",
+    "founderRole": "Oprichter, Novma QC Independent Bali",
+    "founderText": "Maruli richtte Novma QC op om eerlijke kwaliteitscontrole namens de eigenaar naar de bouw op Bali te brengen. Hij leidt het inspectieteam en controleert elk rapport persoonlijk voordat het naar de klant gaat.",
+    "missionTitle": "Onze missie",
+    "mission": "Elke eigenaar op Bali helpen met vertrouwen te bouwen, door bouwkwaliteit zichtbaar, meetbaar en onafhankelijk te maken."
+  },
+  "gallery": {
+    "title": "Galerij van bouwinspecties op Bali",
+    "description": "Foto's van inspecties door Novma QC Independent Bali: wapeningscontroles, zetmaattesten van beton, bekisting, metselwerk en afwerking bij villaprojecten op Bali.",
+    "heading": "Bouwplaatsgalerij",
+    "intro": "Echte foto's van projecten die we op Bali inspecteren. Dit is wat we voor u controleren, bezoek na bezoek.",
+    "photos": {
+      "site-rebar-footing": "Inspecteur controleert de funderingswapening aan de hand van de tekeningen",
+      "site-rebar-spacing": "Meten van de wapeningsafstand",
+      "site-slump-test": "Zetmaattest van beton vóór het storten",
+      "site-formwork-check": "Bekisting en wapening gecontroleerd aan de hand van het plan",
+      "site-checklist": "Inspectiechecklist op de bouwplaats",
+      "site-excavation": "Inspecteur op locatie tijdens het grondwerk",
+      "site-foundation": "Funderingsbekisting en stekeinden van kolommen",
+      "site-concrete-check": "Controle van vers beton vóór het storten",
+      "site-concrete-pour": "Betonpomp tijdens een nachtelijke stort",
+      "site-rebar-joint": "Wapeningsknoop van balk en kolom",
+      "site-rebar-cage": "Montage van een wapeningskorf",
+      "site-rebar-delivery": "Controle van geleverde wapening",
+      "site-rebar-bending": "Buigmachine voor wapening op de bouwplaats",
+      "site-upper-floor-formwork": "Bekisting en onderstempeling voor de verdieping",
+      "site-structure": "Voortgang van de constructie bij een villaproject",
+      "site-drainage": "Afwateringsgoot en erfafscheidingsmuur",
+      "site-wall-alignment": "Controle van de wanduitlijning vóór afwerking",
+      "site-wall-plastering": "Wand pleisteren met een rei",
+      "site-wall-plaster-finish": "Pleisterafwerking op wanden van lichte blokken",
+      "site-plumbing-rough-in": "Ruwe sanitaire installatie en onderbouw van de wastafel"
+    }
+  },
+  "faq": {
+    "title": "FAQ: onafhankelijke bouwinspectie op Bali",
+    "description": "Antwoorden over onafhankelijke bouwinspectie op Bali: hoe we starten, kosten en betaling, rapporten, onafhankelijkheid van aannemers en instappen in een lopend project.",
+    "heading": "Veelgestelde vragen",
+    "intro": "Antwoorden op de vragen die eigenaren en investeerders ons het vaakst stellen. Staat uw vraag er niet bij? Stel hem via WhatsApp.",
+    "items": [
+      {
+        "q": "Wat doet Novma QC Independent Bali?",
+        "a": "We bieden onafhankelijk bouwtoezicht en projectverificatie namens eigenaren en investeerders. Met regelmatige inspecties en feitelijke rapporten controleren we documenten, voortgang, uitvoering, budget en planning. We bouwen niet: we controleren wat er wordt gebouwd."
+      },
+      {
+        "q": "Bent u verbonden aan aannemers of ontwikkelaars?",
+        "a": "Nee. We zijn een onafhankelijke derde partij. We zijn niet verbonden aan de aannemers, ontwikkelaars of leveranciers van uw project en ontvangen geen commissie van hen. U bent onze enige klant op uw project."
+      },
+      {
+        "q": "Hoe begint de samenwerking?",
+        "a": "Met een gratis adviesgesprek. Stuur ons de locatie, de fase en een paar foto's of tekeningen via WhatsApp of e-mail. Daarna adviseren we een pakket, controleren we uw documenten, houden we een afstemmingsoverleg en starten we het toezicht."
+      },
+      {
+        "q": "Mijn project is al begonnen. Kunt u nog helpen?",
+        "a": "Ja. Veel klanten benaderen ons tijdens de bouw. Een projectaudit van één of twee bezoeken is vaak de beste eerste stap: die laat zien waar het project staat en wat nu aandacht nodig heeft."
+      },
+      {
+        "q": "Vertraagt uw betrokkenheid de bouw?",
+        "a": "Nee. We sturen het werk van de aannemer niet aan en leggen het niet stil. We inspecteren periodiek en rapporteren objectief. Problemen vroeg vinden voorkomt meestal vertraging en kostbaar herstelwerk."
+      },
+      {
+        "q": "Ik woon in het buitenland. Hoe volg ik mijn project?",
+        "a": "Via onze schriftelijke rapporten met gedateerde foto's na elk bezoek, en videogesprekken wanneer nodig. Onze rapporten zijn in het Engels geschreven voor eigenaren die geen ingenieur zijn."
+      },
+      {
+        "q": "Wat staat er in de rapporten?",
+        "a": "Een overzicht van de projectstatus, een beoordeling van kwaliteit en uitvoering, een momentopname van budget en planning, gevonden risico's en afwijkingen, gedateerde foto's en duidelijke aanbevelingen."
+      },
+      {
+        "q": "Hoe is de betaling opgebouwd?",
+        "a": "In drie fasen: 30% bij ondertekening van de overeenkomst, 60% tijdens de toezichtfase en 10% in de eindfase met het eindrapport."
+      },
+      {
+        "q": "Kan ik mijn pakket later wijzigen?",
+        "a": "Ja. Als de omvang, planning of het gewenste niveau van toezicht verandert, passen we het pakket samen met u aan."
+      },
+      {
+        "q": "Welke gebieden op Bali bestrijkt u?",
+        "a": "We zijn gevestigd in Jimbaran en werken op heel Bali, waaronder Uluwatu, Jimbaran, Canggu, Seminyak, Denpasar, Sanur, Ubud en Tabanan. Neem contact op voor andere locaties."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact met Novma QC Independent Bali",
+    "description": "Neem contact op met Novma QC Independent Bali voor een gratis risicocheck van uw project. WhatsApp +62 851 6302 7667, office@qcindependentbali.com, Jimbaran, Bali.",
+    "heading": "Vraag een gratis risicocheck aan",
+    "intro": "De snelste manier om ons te bereiken is WhatsApp. Vertel ons over uw project en we antwoorden binnen één werkdag met een eerste oordeel en de volgende stappen.",
+    "sendTitle": "Stuur ons voor een nuttig antwoord",
+    "send": [
+      "De locatie van het project op Bali",
+      "Type en grootte van het gebouw (villa, woning, guesthouse...)",
+      "Huidige fase: ontwerp, niet gestart, in aanbouw of afwerking",
+      "Een paar foto's van de bouwplaats, tekeningen of het contract als u die hebt",
+      "Uw grootste zorg"
+    ],
+    "channelsTitle": "Direct contact",
+    "whatsappLabel": "WhatsApp",
+    "phoneLabel": "Telefoon",
+    "emailLabel": "E-mail",
+    "addressLabel": "Kantoor",
+    "hoursLabel": "Werktijden",
+    "hours": "Maandag tot zaterdag, 8:00 tot 17:00 (Bali-tijd, WITA)",
+    "mapLink": "Openen in Google Maps",
+    "responseNote": "Tijdens werktijden antwoorden we meestal binnen enkele uren."
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "heading": "Deze pagina bestaat niet",
+    "text": "De pagina is mogelijk verplaatst bij de vernieuwing van onze website.",
+    "back": "Naar de homepage"
+  }
+}

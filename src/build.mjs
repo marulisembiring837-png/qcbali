@@ -17,6 +17,7 @@ const dict = Object.fromEntries(langs.map(l => [l, JSON.parse(fs.readFileSync(pa
 const DEF = site.defaultLang;
 const SERVICES = ['independent-inspection', 'construction-management', 'document-review', 'project-audit'];
 const SVC_IMG = { 'independent-inspection': 'svc-inspection', 'construction-management': 'svc-management', 'document-review': 'svc-documents', 'project-audit': 'svc-audit' };
+const SVC_PRICE = { 'independent-inspection': 550, 'construction-management': 1200, 'document-review': 200, 'project-audit': 250 };
 const GALLERY = Object.keys(dict[DEF].gallery.photos);
 const showSamples = PREVIEW || !site.testimonialsAreSamples;
 
@@ -83,8 +84,21 @@ function testimonials(t) {
 function serviceCards(t, l, key, skip) {
   return `<div class="${skip ? "grid3" : "grid4"} svc-cards">${SERVICES.filter(s => s !== skip).map(s => {
     const S = t.services.items[s];
-    return `<a class="svc-card" href="${href(key, l, 'services/' + s + '/')}">${img(l, key, SVC_IMG[s], S.name, { sizes: '(max-width:700px) 100vw, 25vw' })}<div><h3>${esc(S.name)}</h3><p>${esc(S.short)}</p><span class="more">${esc(t.common.learnMore)} ${icon.arrow}</span></div></a>`;
+    return `<a class="svc-card" href="${href(key, l, 'services/' + s + '/')}">${img(l, key, SVC_IMG[s], S.name, { sizes: '(max-width:700px) 100vw, 25vw' })}<div><h3>${esc(S.name)}</h3><p>${esc(S.short)}</p><p class="card-price">${esc(S.price)}</p><span class="more">${esc(t.common.learnMore)} ${icon.arrow}</span></div></a>`;
   }).join('')}</div>`;
+}
+
+function pricingTable(t, l, key) {
+  const P = t.services.pricing;
+  return `<section class="band band-soft" id="pricing"><div class="wrap">
+  <div class="head-row"><div><h2>${esc(P.title)}</h2><p>${esc(P.intro)}</p></div></div>
+  <div class="price-table" role="table" aria-label="${esc(P.title)}">
+    <div class="price-row price-head" role="row"><span role="columnheader">${esc(P.colService)}</span><span role="columnheader">${esc(P.colPrice)}</span></div>
+    ${P.rows.map(r => `<div class="price-row" role="row"><div role="cell"><strong>${esc(r.name)}</strong><span>${esc(r.detail)}</span></div><div role="cell" class="price">${esc(r.price)}</div></div>`).join('')}
+  </div>
+  <ul class="price-notes">${P.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>
+  <div class="actions">${waBtn(t)}${emailLink(t, 'btn btn-outline')}</div>
+</div></section>`;
 }
 
 function steps(t) {
@@ -122,7 +136,7 @@ function orgLd(t, l) {
     founder: { '@type': 'Person', name: site.founder },
     knowsLanguage: ['en', 'id'],
     ...(site.sameAs.length ? { sameAs: site.sameAs } : {}),
-    hasOfferCatalog: { '@type': 'OfferCatalog', name: t.common.nav.services, itemListElement: SERVICES.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: t.services.items[s].name, url: abs(l, 'services/' + s + '/') } })) }
+    hasOfferCatalog: { '@type': 'OfferCatalog', name: t.common.nav.services, itemListElement: SERVICES.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: t.services.items[s].name, url: abs(l, 'services/' + s + '/') }, priceSpecification: { '@type': 'PriceSpecification', minPrice: SVC_PRICE[s], priceCurrency: 'USD' } })) }
   };
 }
 
@@ -189,7 +203,7 @@ ${body}
       <a class="logo logo-light" href="${href(key, l, '')}"><img src="${asset(l, key, 'img/logo-mark.png')}" width="76" height="46" alt=""><span><strong>NOVMA</strong><small>QC Independent Bali</small></span></a>
       <p>${esc(C.footer.about)}</p>
     </div>
-    <div><h2>${esc(C.footer.explore)}</h2><ul>${nav.slice(1).map(([k, p]) => `<li><a href="${href(key, l, p)}">${esc(C.nav[k])}</a></li>`).join('')}</ul></div>
+    <div><h2>${esc(C.footer.explore)}</h2><ul>${nav.slice(1).map(([k, p]) => `<li><a href="${href(key, l, p)}">${esc(C.nav[k])}</a></li>`).join('')}<li><a href="${href(key, l, 'services/')}#pricing">${esc(C.nav.pricing)}</a></li></ul></div>
     <div><h2>${esc(C.footer.servicesTitle)}</h2><ul>${SERVICES.map(s => `<li><a href="${href(key, l, 'services/' + s + '/')}">${esc(t.services.items[s].name)}</a></li>`).join('')}</ul></div>
     <div><h2>${esc(C.footer.contactTitle)}</h2><ul class="foot-contact">
       <li><a href="${waLink(t)}" target="_blank" rel="noopener">${icon.wa}<span>${esc(site.phone)}</span></a></li>
@@ -229,7 +243,7 @@ pages[''] = (t, l, key) => {
 </div></section>
 
 <section class="band band-soft"><div class="wrap">
-  <div class="head-row"><div><h2>${esc(H.servicesTitle)}</h2><p>${esc(H.servicesText)}</p></div><a class="link" href="${href(key, l, 'services/')}">${esc(t.common.allServices)} ${icon.arrow}</a></div>
+  <div class="head-row"><div><h2>${esc(H.servicesTitle)}</h2><p>${esc(H.servicesText)}</p></div><span class="links"><a class="link" href="${href(key, l, 'services/')}#pricing">${esc(t.common.nav.pricing)} ${icon.arrow}</a><a class="link" href="${href(key, l, 'services/')}">${esc(t.common.allServices)} ${icon.arrow}</a></span></div>
   ${serviceCards(t, l, key)}
 </div></section>
 
@@ -260,6 +274,7 @@ pages['services/'] = (t, l, key) => {
     const X = S.items[s];
     return `<article class="svc-row">${img(l, key, SVC_IMG[s], X.name, { sizes: '(max-width:900px) 100vw, 40vw' })}<div><h2><a href="${href(key, l, 'services/' + s + '/')}">${esc(X.name)}</a></h2><p class="lead">${esc(X.intro)}</p><p><strong>${esc(S.forTitle)}:</strong> ${esc(X.for)}</p><a class="btn btn-outline" href="${href(key, l, 'services/' + s + '/')}">${esc(t.common.learnMore)}</a></div></article>`;
   }).join('')}</div></section>
+${pricingTable(t, l, key)}
 ${testimonials(t)}
 ${ctaBand(t, l, key)}`;
   return { title: S.title, description: S.description, body, ld: [breadcrumbLd(t, l, [[t.common.nav.services, key]])] };
@@ -273,12 +288,13 @@ for (const s of SERVICES) {
 <div class="wrap">${breadcrumb(t, l, key, crumbs)}</div>
 <section class="band pt0"><div class="wrap split">
   <div><p class="lead">${esc(X.intro)}</p><div class="for-box"><h2>${esc(S.forTitle)}</h2><p>${esc(X.for)}</p></div><div class="actions">${waBtn(t)}${emailLink(t, 'btn btn-outline')}</div></div>
-  <div class="card"><h2>${esc(S.includedTitle)}</h2><ul class="checks">${X.included.map(i => `<li>${icon.check}<span>${esc(i)}</span></li>`).join('')}</ul></div>
+  <div class="card"><p class="price-tag">${esc(X.price)}</p><h2>${esc(S.includedTitle)}</h2><ul class="checks">${X.included.map(i => `<li>${icon.check}<span>${esc(i)}</span></li>`).join('')}</ul></div>
 </div></section>
 <section class="band band-navy"><div class="wrap"><h2>${esc(t.home.stepsTitle)}</h2>${steps(t)}</div></section>
+${pricingTable(t, l, key)}
 <section class="band"><div class="wrap"><h2>${esc(S.otherTitle)}</h2>${serviceCards(t, l, key, s)}</div></section>
 ${ctaBand(t, l, key)}`;
-    const ld = [breadcrumbLd(t, l, crumbs), { '@type': 'Service', name: X.name, serviceType: X.name, description: X.description, url: abs(l, key), provider: { '@id': site.domain + '/#business' }, areaServed: { '@type': 'AdministrativeArea', name: 'Bali, Indonesia' } }];
+    const ld = [breadcrumbLd(t, l, crumbs), { '@type': 'Service', name: X.name, serviceType: X.name, description: X.description, url: abs(l, key), provider: { '@id': site.domain + '/#business' }, offers: { '@type': 'Offer', priceSpecification: { '@type': 'PriceSpecification', minPrice: SVC_PRICE[s], priceCurrency: 'USD' } }, areaServed: { '@type': 'AdministrativeArea', name: 'Bali, Indonesia' } }];
     return { title: X.title, description: X.description, body, ld, ogImage: null };
   };
 }

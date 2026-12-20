@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "lang": "de",
+    "name": "Deutsch",
+    "dir": "ltr",
+    "ogLocale": "de_DE"
+  },
+  "common": {
+    "brand": "Novma QC Independent Bali",
+    "brandShort": "Novma QC",
+    "tagline": "Unabhängige Qualitätskontrolle und Bauinspektion auf Bali",
+    "skip": "Zum Inhalt springen",
+    "menu": "Menü",
+    "close": "Schließen",
+    "nav": {
+      "home": "Start",
+      "services": "Leistungen",
+      "how": "Ablauf",
+      "about": "Über uns",
+      "gallery": "Baustellen-Galerie",
+      "faq": "FAQ",
+      "contact": "Kontakt",
+      "pricing": "Preise"
+    },
+    "ctaPrimary": "Kostenlosen Projekt-Risikocheck anfragen",
+    "ctaShort": "Kostenlose Beratung",
+    "ctaWhatsapp": "Per WhatsApp schreiben",
+    "ctaEmail": "E-Mail schreiben",
+    "ctaCall": "Anrufen",
+    "learnMore": "Mehr erfahren",
+    "allServices": "Alle Leistungen",
+    "breadcrumbHome": "Start",
+    "waMessage": "Hallo Novma QC, ich möchte einen kostenlosen Risikocheck für mein Bauprojekt auf Bali.",
+    "emailSubject": "Kostenloser Projekt-Risikocheck",
+    "emailBody": "Hallo Novma QC,\n\nStandort des Projekts:\nArt des Gebäudes (Villa, Haus, Gästehaus...):\nAktueller Stand (Planung / nicht begonnen / im Bau / Ausbau):\nPläne oder Vertrag vorhanden (ja/nein):\nMein größtes Anliegen:\n\nVielen Dank.",
+    "footer": {
+      "about": "Novma QC Independent Bali arbeitet für Eigentümer und ausländische Investoren, nicht für Bauunternehmen. Wir prüfen, verifizieren und dokumentieren, was auf Ihrer Baustelle wirklich gebaut wird, damit Sie auf Grundlage von Fakten entscheiden.",
+      "explore": "Entdecken",
+      "servicesTitle": "Leistungen",
+      "contactTitle": "Kontakt",
+      "languages": "Sprachen",
+      "rights": "Alle Rechte vorbehalten."
+    },
+    "cta": {
+      "title": "Läuft Ihr Projekt nach Plan? Finden Sie es heraus, bevor es teuer wird.",
+      "text": "Senden Sie uns den Standort Ihres Projekts, den aktuellen Stand und einige Fotos oder Pläne. Innerhalb eines Werktags erhalten Sie eine kostenlose erste Einschätzung der wichtigsten Risiken und der nächsten Prüfpunkte. Unverbindlich.",
+      "note": "Wir antworten auf Englisch. Nachrichten auf Deutsch sind willkommen."
+    },
+    "testimonials": {
+      "title": "Das sagen unsere Kunden",
+      "sampleBadge": "Beispielbewertung: vor dem Start durch eine echte Kundenbewertung ersetzen",
+      "items": [
+        {
+          "quote": "Ich lebe in Melbourne und habe in Canggu eine Villa mit drei Schlafzimmern gebaut. Die wöchentlichen Fotoberichte zeigten mir genau, was passierte, und sie entdeckten ein Bewehrungsproblem, bevor die Decke betoniert wurde.",
+          "name": "Daniel R.",
+          "role": "Villenbesitzer, Canggu"
+        },
+        {
+          "quote": "Ihre Dokumentenprüfung fand Lücken in unserem Vertrag und in der Spezifikation für den Pool. Das vor der Unterschrift zu klären, hat uns später viele Diskussionen mit dem Bauunternehmen erspart.",
+          "name": "Sophie M.",
+          "role": "Investorin, Uluwatu"
+        },
+        {
+          "quote": "Klar, ehrlich und unabhängig. Sie sagten uns, was gut war und was nicht, mit Fotos und Messungen, und standen nie auf der Seite des Bauunternehmens.",
+          "name": "Marco & Elena T.",
+          "role": "Gästehausbesitzer, Ubud"
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Unabhängige Bau-Qualitätskontrolle und Inspektion auf Bali",
+    "description": "Novma QC Independent Bali: unabhängige Bauinspektion, Qualitätskontrolle und Bauherrenvertretung für Villen- und Immobilieninvestoren auf Bali. Fotoberichte, keine Bindung an Bauunternehmen.",
+    "heroKicker": "Unabhängige Qualitätskontrolle auf Bali",
+    "heroTitle": "Ihre Augen auf der Baustelle auf Bali, nur für Sie im Einsatz",
+    "heroText": "Wir prüfen den Bau Ihrer Villa oder Immobilie, vergleichen ihn mit Plänen und Vertrag und senden Ihnen klare Fotoberichte, damit Mängel behoben werden, bevor sie im Beton verschwinden.",
+    "heroSecondary": "Unsere Leistungen",
+    "trust": [
+      "Unabhängig von Bauunternehmen und Bauträgern",
+      "Regelmäßige Besuche und datierte Fotoberichte",
+      "Berichte auf Englisch",
+      "Sitz in Jimbaran, tätig auf ganz Bali"
+    ],
+    "problemTitle": "Was passiert, wenn niemand das Bauunternehmen kontrolliert",
+    "problemText": "Wer aus dem Ausland auf Bali baut, muss den Berichten des Bauunternehmens selbst vertrauen. Ohne unabhängige Kontrolle werden diese Probleme oft zu spät entdeckt, wenn die Behebung Abriss und Neubau bedeutet.",
+    "problems": [
+      {
+        "title": "Materialien unter Spezifikation",
+        "text": "Dünnere Bewehrung, schwächerer Beton oder billigere Materialien als vereinbart, versteckt in der Konstruktion."
+      },
+      {
+        "title": "Ausführung weicht von den Plänen ab",
+        "text": "Falsche Maße, Höhen oder Grundrisse, etwa eine Treppe, die im Alltag zu steil ist."
+      },
+      {
+        "title": "Verzögerungen und Budgetüberschreitungen",
+        "text": "Fortschrittsmeldungen und Zahlungsforderungen, die nicht dem tatsächlichen Stand entsprechen."
+      },
+      {
+        "title": "Teure Nacharbeiten",
+        "text": "Mängel, die erst bei der Übergabe auffallen, kosten weit mehr als solche, die während des Baus erkannt werden."
+      }
+    ],
+    "problemNote": "Hausbesitzer auf Bali teilen solche Geschichten regelmäßig in sozialen Medien. Unabhängige Qualitätskontrolle sorgt dafür, dass Ihnen das nicht passiert.",
+    "servicesTitle": "Unsere Leistungen",
+    "servicesText": "Wählen Sie die passende Kontrolltiefe für Ihr Projekt, von einem Audit-Besuch bis zum vollständigen Baumanagement.",
+    "whyTitle": "Warum Eigentümer Novma QC wählen",
+    "stepsTitle": "So arbeiten wir",
+    "stepsText": "Ein klarer Ablauf vom ersten Gespräch bis zum Abschlussbericht.",
+    "galleryTitle": "Aus unseren aktuellen Baustelleninspektionen",
+    "galleryText": "Echte Fotos aus Projekten, die wir auf Bali begleiten: Bewehrungskontrollen, Betonprüfungen, Schalung und Ausbau.",
+    "galleryLink": "Zur Baustellen-Galerie"
+  },
+  "services": {
+    "title": "Bauinspektion und Qualitätskontrolle auf Bali",
+    "description": "Unabhängige Inspektion, Baumanagement, Dokumentenprüfung und Projekt-Audits für Villen und Immobilienprojekte auf Bali. Qualitätskontrolle auf Seiten des Eigentümers mit Fotoberichten.",
+    "heading": "Leistungen für Eigentümer und Investoren",
+    "intro": "Jede Leistung erbringen wir auf Ihrer Seite des Tisches. Wir bauen nicht, verkaufen keine Materialien und nehmen keine Provisionen von Bauunternehmen. Unsere einzige Aufgabe ist, Ihnen die Wahrheit über Ihr Projekt zu sagen.",
+    "includedTitle": "Was enthalten ist",
+    "forTitle": "Ideal für",
+    "otherTitle": "Weitere Leistungen",
+    "items": {
+      "independent-inspection": {
+        "name": "Unabhängiger Bauinspektor",
+        "title": "Unabhängiger Bauinspektor auf Bali",
+        "description": "Unabhängige Baustelleninspektionen auf Bali. Wir prüfen Ausführung, Materialien und Planübereinstimmung für Villenbesitzer und Investoren, mit Fotoberichten.",
+        "short": "Regelmäßige Inspektionen vor Ort, die Qualität, Ausführung und Übereinstimmung mit den genehmigten Plänen und Spezifikationen prüfen.",
+        "intro": "Ein unabhängiger Inspektor besucht Ihre Baustelle nach festem Zeitplan und prüft die Arbeiten anhand von Plänen, Spezifikationen und Vertrag. Nach jedem Besuch erhalten Sie einen objektiven Bericht mit Fotos, Messungen und klaren Empfehlungen.",
+        "included": [
+          "Geplante Baustellenbesuche, wöchentlich oder alle zwei Wochen",
+          "Prüfung von Bewehrung, Schalung, Beton, Mauerwerk, Abdichtung und Ausbau",
+          "Abgleich mit genehmigten Plänen und Spezifikationen",
+          "Datierte Fotodokumentation jeder wichtigen Bauphase",
+          "Schriftlicher Bericht mit Mängeln, Risiken und empfohlenen Maßnahmen",
+          "Nachkontrolle, ob Mängel behoben wurden"
+        ],
+        "for": "Eigentümer und Investoren mit Bauunternehmen, die einen unabhängigen Nachweis guter Ausführung wollen.",
+        "price": "Ab 550 USD / Monat"
+      },
+      "construction-management": {
+        "name": "Baumanagement",
+        "title": "Baumanagement und Bauherrenvertretung auf Bali",
+        "description": "Bauherrenvertretung und Baumanagement auf Bali: Wir koordinieren Bauunternehmen, verfolgen Fortschritt, Zeitplan und Budget und vertreten die Interessen des Eigentümers vor Ort.",
+        "short": "Wir vertreten Sie auf der Baustelle, koordinieren das Bauunternehmen und halten Fortschritt, Qualität, Zeit und Budget im Einklang mit Ihren Zielen.",
+        "intro": "Wenn Sie nicht auf Bali sein können, sind wir für Sie da. Wir koordinieren Bauunternehmen, Planer und Lieferanten, verfolgen Entscheidungen und sorgen dafür, dass Fortschritt, Qualität, Zeitplan und Zahlungen dem Vereinbarten entsprechen.",
+        "included": [
+          "Vertretung des Eigentümers in Besprechungen mit dem Bauunternehmen",
+          "Fortschrittskontrolle anhand des Zeitplans",
+          "Prüfung von Abschlagsrechnungen vor Ihrer Zahlung",
+          "Qualitätsinspektionen in jeder kritischen Phase",
+          "Prüfung von Änderungs- und Nachtragsanfragen",
+          "Regelmäßige Fortschrittsberichte und Videocalls mit Ihnen"
+        ],
+        "for": "Eigentümer im Ausland, die eine vertrauenswürdige Person suchen, die den Bau in ihrem Namen führt.",
+        "price": "Ab 1.200 USD / Monat"
+      },
+      "document-review": {
+        "name": "Dokumentenprüfung",
+        "title": "Prüfung von Bauunterlagen und Verträgen auf Bali",
+        "description": "Prüfung von Bauplänen, Spezifikationen, Leistungsverzeichnissen und Verträgen auf Bali. Risiken, Lücken und Unklarheiten erkennen, bevor Sie unterschreiben oder bauen.",
+        "short": "Wir prüfen Pläne, Spezifikationen, Angebote und Verträge, um Risiken, Lücken und Unklarheiten vor oder während des Baus zu finden.",
+        "intro": "Viele Baustellenprobleme beginnen auf dem Papier: ein fehlendes Detail, eine vage Spezifikation oder ein Vertrag, der nicht regelt, wer bei Problemen zahlt. Wir lesen Ihre Unterlagen mit den Augen eines Ingenieurs und sagen Ihnen, was zu klären ist, bevor ein Streit entsteht.",
+        "included": [
+          "Prüfung der Architektur- und Tragwerkspläne",
+          "Prüfung von Spezifikationen und Materiallisten",
+          "Kontrolle von Leistungsverzeichnis und Angeboten",
+          "Prüfung des Bauvertrags aus Sicht des Eigentümers",
+          "Liste von Risiken, Lücken und Fragen an das Bauunternehmen",
+          "Gespräch, in dem wir Ihnen die Ergebnisse erläutern"
+        ],
+        "for": "Eigentümer vor der Vertragsunterzeichnung oder wenn Kosten und Umfang unklar sind.",
+        "price": "Ab 200 USD"
+      },
+      "project-audit": {
+        "name": "Projekt-Audit (1 oder 2 Besuche)",
+        "title": "Bauprojekt-Audit auf Bali (1 oder 2 Baustellenbesuche)",
+        "description": "Einmaliges Bauprojekt-Audit auf Bali: ein oder zwei Baustellenbesuche zur Bewertung von Qualität, Fortschritt und Risiken, mit schriftlichem Bericht und Expertenempfehlungen.",
+        "short": "Eine gezielte unabhängige Bewertung in ein oder zwei Besuchen: Qualität, Fortschritt und Risiken, gefolgt von Expertenempfehlungen.",
+        "intro": "Unsicher, ob Ihr Projekt gut läuft? Ein Projekt-Audit liefert eine ehrliche Momentaufnahme. In ein oder zwei Besuchen bewerten wir die Qualität der Arbeiten, vergleichen den Fortschritt mit Zeitplan und geleisteten Zahlungen und listen die Risiken auf, bei denen Sie handeln sollten.",
+        "included": [
+          "Ein oder zwei Baustellenbesuche durch unseren Inspektor",
+          "Qualitätsbewertung der sichtbaren Arbeiten",
+          "Fortschritt im Vergleich zu Zeitplan und geleisteten Zahlungen",
+          "Fotodokumentation der Befunde",
+          "Schriftlicher Audit-Bericht mit Prioritäten",
+          "Empfehlung für die nächsten Schritte"
+        ],
+        "for": "Projekte, die bereits im Bau sind, Käufer einer unfertigen Immobilie oder Eigentümer, die eine Zweitmeinung möchten.",
+        "price": "Ab 250 USD"
+      }
+    },
+    "pricing": {
+      "title": "Preise",
+      "intro": "Klare Einstiegspreise in US-Dollar. Ihr endgültiges Angebot hängt von Größe, Bauphase und Standort Ihres Projekts ab und wird vor Beginn schriftlich bestätigt.",
+      "colService": "Leistung",
+      "colPrice": "Preis",
+      "rows": [
+        {
+          "name": "Kostenloser Projekt-Risikocheck",
+          "detail": "Erste Einschätzung Ihrer Fotos und Unterlagen innerhalb eines Werktags",
+          "price": "Kostenlos"
+        },
+        {
+          "name": "Projekt-Audit, 1 Besuch",
+          "detail": "Villa unter 200 m²",
+          "price": "Ab 250 USD"
+        },
+        {
+          "name": "Projekt-Audit, 1 Besuch",
+          "detail": "Villa 200 bis 400 m²",
+          "price": "Ab 350 USD"
+        },
+        {
+          "name": "Projekt-Audit, 1 Besuch",
+          "detail": "Luxusvilla oder über 400 m²",
+          "price": "Ab 550 USD"
+        },
+        {
+          "name": "Projekt-Audit, 2 Besuche",
+          "detail": "Preis für 1 Besuch plus 50 %",
+          "price": "Ab 375 USD"
+        },
+        {
+          "name": "Dokumentenprüfung",
+          "detail": "Pläne, Spezifikationen, Angebot und Vertrag",
+          "price": "Ab 200 USD"
+        },
+        {
+          "name": "Unabhängiger Bauinspektor",
+          "detail": "1 Besuch pro Woche, mit Bericht nach jedem Besuch",
+          "price": "Ab 550 USD / Monat"
+        },
+        {
+          "name": "Unabhängiger Bauinspektor",
+          "detail": "2 Besuche pro Woche, mit Bericht nach jedem Besuch",
+          "price": "Ab 950 USD / Monat"
+        },
+        {
+          "name": "Baumanagement",
+          "detail": "Bauherrenvertretung, individuelles Angebot",
+          "price": "Ab 1.200 USD / Monat"
+        }
+      ],
+      "notes": [
+        "Alle Preise sind Einstiegspreise. Das endgültige Angebot hängt von Gebäudegröße, Bauphase und Standort ab.",
+        "Fahrtkostenzuschlag von 25 USD pro Besuch für Baustellen, die mehr als 60 Minuten von Jimbaran entfernt sind.",
+        "Zahlung in drei Etappen: 30 %, 60 % und 10 %."
+      ],
+      "priceLabel": "Preis"
+    }
+  },
+  "how": {
+    "title": "So funktioniert unsere Bauüberwachung",
+    "description": "So arbeitet Novma QC Independent Bali: kostenlose Beratung, Paketauswahl, Dokumentenprüfung, Abstimmungsgespräch und regelmäßige Baustellenüberwachung mit Fotoberichten.",
+    "heading": "Ablauf",
+    "intro": "Ein klarer, strukturierter Ablauf, der Ihnen volle Transparenz über Ihren Bau gibt, vom ersten Gespräch bis zum Abschlussbericht.",
+    "steps": [
+      {
+        "title": "Kostenlose Beratung",
+        "text": "Wir sprechen über Ihr Projekt, seinen Stand und Ihre Bedenken, online oder vor Ort. Sie erhalten unsere erste fachliche Einschätzung und eine Empfehlung für die passende Kontrolltiefe."
+      },
+      {
+        "title": "Paket wählen",
+        "text": "Sie wählen Leistung und Berichtsfrequenz passend zu Größe, Komplexität und Stand Ihres Projekts. Umfang, Besuche und Berichtsformat werden schriftlich vereinbart."
+      },
+      {
+        "title": "Start und Unterlagen",
+        "text": "Sie stellen Pläne, Spezifikationen, Vertrag und Zeitplan bereit. Wir studieren sie, damit jede Inspektion an dem gemessen wird, was Sie tatsächlich vereinbart haben."
+      },
+      {
+        "title": "Abstimmungsgespräch",
+        "text": "Wir legen Prioritäten fest, was in jeder Phase geprüft wird, wie Mängel gemeldet werden und wie wir mit Ihnen und dem Bauunternehmen kommunizieren."
+      },
+      {
+        "title": "Baustellenüberwachung und Berichte",
+        "text": "Unser Inspektor besucht die Baustelle nach Plan. Nach jedem Besuch erhalten Sie einen strukturierten Bericht mit datierten Fotos, Befunden und empfohlenen Maßnahmen."
+      }
+    ],
+    "reportsTitle": "Das enthält jeder Bericht",
+    "reports": [
+      "Überblick über den Projektstand",
+      "Bewertung von Qualität und Ausführung",
+      "Momentaufnahme von Budget und Zeitplan",
+      "Erkannte Risiken und Abweichungen",
+      "Datierte Fotodokumentation",
+      "Klare Empfehlungen"
+    ],
+    "paymentTitle": "Einfache Zahlung in Etappen",
+    "paymentText": "Unser Honorar ist in drei Etappen aufgeteilt, damit beide Seiten abgesichert sind.",
+    "payments": [
+      {
+        "pct": "30%",
+        "title": "Dienstleistungsvertrag",
+        "text": "Bei Unterzeichnung. Deckt Koordination, Dokumentenprüfung, Überwachungsplan und Inspektionstermine ab."
+      },
+      {
+        "pct": "60%",
+        "title": "Überwachungsphase",
+        "text": "Während der aktiven Überwachung: Inspektionen, Fortschrittsbewertung, Qualitätsprüfungen und Berichte."
+      },
+      {
+        "pct": "10%",
+        "title": "Abschluss",
+        "text": "Nach Abschluss des vereinbarten Umfangs, mit Abschlussbericht, Bewertungszusammenfassung und Dokumentation des Endzustands."
+      }
+    ]
+  },
+  "about": {
+    "title": "Über Novma QC Independent Bali",
+    "description": "Novma QC Independent Bali ist ein unabhängiges Unternehmen für Bau-Qualitätskontrolle in Jimbaran, Bali, gegründet von Maruli Sembiring, tätig für Eigentümer und ausländische Investoren.",
+    "heading": "Unabhängig aus Prinzip",
+    "intro": "Novma QC Independent Bali unterstützt ausländische Investoren und Eigentümer mit unabhängiger Projektaufsicht, Qualitätssicherung und transparenter Bauüberwachung. Wir schließen die Lücke zwischen Ihren Erwartungen und dem, was auf der Baustelle entsteht.",
+    "storyTitle": "Warum es uns gibt",
+    "story": "Bauen auf Bali ist eine großartige Investition, aber ein Bauunternehmen aus einem anderen Land zu steuern ist schwer. Berichte kommen von derselben Firma, die die Arbeit macht, und Probleme zeigen sich oft erst bei der Übergabe. Wir haben Novma QC gegründet, um Eigentümern einen ehrlichen, technischen Blick auf ihr Projekt zu geben, von jemandem, der nichts zu verbergen hat.",
+    "independenceTitle": "Was unabhängig für uns bedeutet",
+    "independence": [
+      "Wir sind mit keinem Bauunternehmen, Bauträger oder Lieferanten verbunden.",
+      "Wir nehmen keine Provisionen oder Vermittlungsgebühren von denen, die wir prüfen.",
+      "Wir werden ausschließlich von Ihnen, dem Eigentümer, bezahlt.",
+      "Unsere Berichte beruhen auf Fakten vor Ort: Fotos, Messungen und Dokumenten."
+    ],
+    "whyTitle": "Warum wir",
+    "why": [
+      {
+        "title": "Qualifiziertes Team",
+        "text": "Inspektoren mit Bauingenieur-Hintergrund und Baustellenerfahrung bei Villen und Wohnprojekten auf Bali."
+      },
+      {
+        "title": "Wirklich unabhängig",
+        "text": "Keine Bindung an Bauunternehmen oder Bauträger, daher objektive Beobachtungen."
+      },
+      {
+        "title": "Fokus auf Bauqualität",
+        "text": "Wir prüfen die Details, die für die Haltbarkeit zählen: Tragwerk, Abdichtung und Ausbau."
+      },
+      {
+        "title": "Transparente, faire Preise",
+        "text": "Klarer Umfang und klares Honorar, schriftlich vereinbart vor Beginn. Keine versteckten Kosten."
+      },
+      {
+        "title": "Bauherrenvertretung",
+        "text": "Wir sprechen auf der Baustelle für Sie und bleiben dran, bis Mängel behoben sind."
+      },
+      {
+        "title": "Investorenfreundlich",
+        "text": "Berichte auf Englisch, geschrieben für Eigentümer, die nicht auf Bali und keine Ingenieure sind."
+      }
+    ],
+    "founderTitle": "Gründer",
+    "founderName": "Maruli Sembiring",
+    "founderRole": "Gründer, Novma QC Independent Bali",
+    "founderText": "Maruli gründete Novma QC, um ehrliche Qualitätskontrolle auf Seiten des Eigentümers in den Bau auf Bali zu bringen. Er leitet das Inspektionsteam und prüft jeden Bericht persönlich, bevor er an den Kunden geht.",
+    "missionTitle": "Unsere Mission",
+    "mission": "Jedem Eigentümer auf Bali helfen, mit Zuversicht zu bauen, indem wir Bauqualität sichtbar, messbar und unabhängig machen."
+  },
+  "gallery": {
+    "title": "Galerie unserer Bauinspektionen auf Bali",
+    "description": "Fotos von Baustelleninspektionen durch Novma QC Independent Bali: Bewehrungskontrollen, Beton-Setzmaßprüfungen, Schalung, Mauerwerk und Ausbau bei Villenprojekten auf Bali.",
+    "heading": "Baustellen-Galerie",
+    "intro": "Echte Fotos aus Projekten, die wir auf Bali prüfen. Genau das kontrollieren wir für Sie, Besuch für Besuch.",
+    "photos": {
+      "site-rebar-footing": "Inspektor prüft die Fundamentbewehrung anhand der Pläne",
+      "site-rebar-spacing": "Messung des Bewehrungsabstands",
+      "site-slump-test": "Setzmaßprüfung des Betons vor dem Betonieren",
+      "site-formwork-check": "Schalung und Bewehrung anhand des Plans geprüft",
+      "site-checklist": "Inspektions-Checkliste auf der Baustelle",
+      "site-excavation": "Inspektor vor Ort während der Erdarbeiten",
+      "site-foundation": "Fundamentschalung und Anschlussbewehrung der Stützen",
+      "site-concrete-check": "Kontrolle des Frischbetons vor dem Einbau",
+      "site-concrete-pour": "Betonpumpe beim nächtlichen Betonieren",
+      "site-rebar-joint": "Bewehrungsknoten Träger und Stütze",
+      "site-rebar-cage": "Montage eines Bewehrungskorbs",
+      "site-rebar-delivery": "Kontrolle der gelieferten Bewehrung",
+      "site-rebar-bending": "Bewehrungsbiegemaschine auf der Baustelle",
+      "site-upper-floor-formwork": "Schalung und Abstützung für das Obergeschoss",
+      "site-structure": "Rohbaufortschritt bei einem Villenprojekt",
+      "site-drainage": "Entwässerungsrinne und Grundstücksmauer",
+      "site-wall-alignment": "Kontrolle der Wandflucht vor dem Ausbau",
+      "site-wall-plastering": "Wandputz mit Richtlatte",
+      "site-wall-plaster-finish": "Putzoberfläche auf Porenbetonwänden",
+      "site-plumbing-rough-in": "Sanitär-Rohinstallation und Waschtischunterbau"
+    }
+  },
+  "faq": {
+    "title": "FAQ: Unabhängige Bauinspektion auf Bali",
+    "description": "Antworten zur unabhängigen Bauinspektion auf Bali: Start, Kosten und Zahlung, Berichte, Unabhängigkeit von Bauunternehmen und Einstieg in laufende Projekte.",
+    "heading": "Häufige Fragen",
+    "intro": "Antworten auf die Fragen, die Eigentümer und Investoren uns am häufigsten stellen. Ihre Frage ist nicht dabei? Fragen Sie uns per WhatsApp.",
+    "items": [
+      {
+        "q": "Was macht Novma QC Independent Bali?",
+        "a": "Wir bieten unabhängige Bauüberwachung und Projektprüfung im Auftrag von Eigentümern und Investoren. Durch regelmäßige Inspektionen und faktenbasierte Berichte prüfen wir Unterlagen, Fortschritt, Ausführungsqualität, Budget und Zeitplan. Wir bauen nicht: Wir prüfen, was gebaut wird."
+      },
+      {
+        "q": "Sind Sie mit Bauunternehmen oder Bauträgern verbunden?",
+        "a": "Nein. Wir sind ein unabhängiger Dritter. Wir sind mit den Bauunternehmen, Bauträgern und Lieferanten Ihres Projekts nicht verbunden und nehmen keine Provisionen von ihnen. Sie sind unser einziger Kunde bei Ihrem Projekt."
+      },
+      {
+        "q": "Wie beginnt die Zusammenarbeit?",
+        "a": "Mit einer kostenlosen Beratung. Senden Sie uns Standort, Stand und einige Fotos oder Pläne per WhatsApp oder E-Mail. Danach empfehlen wir ein Paket, prüfen Ihre Unterlagen, führen ein Abstimmungsgespräch und starten die Baustellenüberwachung."
+      },
+      {
+        "q": "Mein Projekt hat bereits begonnen. Können Sie trotzdem helfen?",
+        "a": "Ja. Viele Kunden kommen während der Bauphase zu uns. Ein Projekt-Audit mit ein oder zwei Besuchen ist oft der beste erste Schritt: Es zeigt, wo das Projekt steht und was jetzt Aufmerksamkeit braucht."
+      },
+      {
+        "q": "Verlangsamt Ihre Beteiligung den Bau?",
+        "a": "Nein. Wir leiten oder stoppen die Arbeit des Bauunternehmens nicht. Wir prüfen regelmäßig und berichten objektiv. Früh erkannte Mängel verhindern meist Verzögerungen und teure Nacharbeiten."
+      },
+      {
+        "q": "Ich lebe im Ausland. Wie verfolge ich mein Projekt?",
+        "a": "Über unsere schriftlichen Berichte mit datierten Fotos nach jedem Besuch und bei Bedarf per Videocall. Unsere Berichte sind auf Englisch und für Eigentümer ohne Ingenieurwissen geschrieben."
+      },
+      {
+        "q": "Was steht in den Berichten?",
+        "a": "Ein Überblick über den Projektstand, eine Bewertung von Qualität und Ausführung, eine Momentaufnahme von Budget und Zeitplan, erkannte Risiken und Abweichungen, datierte Fotos und klare Empfehlungen."
+      },
+      {
+        "q": "Wie ist die Zahlung aufgebaut?",
+        "a": "In drei Etappen: 30 % bei Unterzeichnung des Dienstleistungsvertrags, 60 % während der Überwachungsphase und 10 % zum Abschluss mit dem Abschlussbericht."
+      },
+      {
+        "q": "Kann ich mein Paket später ändern?",
+        "a": "Ja. Wenn sich Umfang, Zeitplan oder die gewünschte Kontrolltiefe ändern, passen wir das Paket gemeinsam mit Ihnen an."
+      },
+      {
+        "q": "Welche Gebiete auf Bali decken Sie ab?",
+        "a": "Wir sitzen in Jimbaran und arbeiten auf ganz Bali, unter anderem in Uluwatu, Jimbaran, Canggu, Seminyak, Denpasar, Sanur, Ubud und Tabanan. Für andere Orte kontaktieren Sie uns bitte."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt zu Novma QC Independent Bali",
+    "description": "Kontaktieren Sie Novma QC Independent Bali für einen kostenlosen Projekt-Risikocheck. WhatsApp +62 851 6302 7667, office@qcindependentbali.com, Jimbaran, Bali.",
+    "heading": "Kostenlosen Projekt-Risikocheck erhalten",
+    "intro": "Am schnellsten erreichen Sie uns per WhatsApp. Erzählen Sie uns von Ihrem Projekt, und wir antworten innerhalb eines Werktags mit einer ersten Einschätzung und den nächsten Schritten.",
+    "sendTitle": "Für eine hilfreiche Antwort senden Sie bitte",
+    "send": [
+      "Standort des Projekts auf Bali",
+      "Art und Größe des Gebäudes (Villa, Haus, Gästehaus...)",
+      "Aktueller Stand: Planung, nicht begonnen, im Bau oder Ausbau",
+      "Einige Baustellenfotos, Pläne oder den Vertrag, falls vorhanden",
+      "Ihr größtes Anliegen"
+    ],
+    "channelsTitle": "Direkter Kontakt",
+    "whatsappLabel": "WhatsApp",
+    "phoneLabel": "Telefon",
+    "emailLabel": "E-Mail",
+    "addressLabel": "Büro",
+    "hoursLabel": "Arbeitszeiten",
+    "hours": "Montag bis Samstag, 8:00 bis 17:00 Uhr (Bali-Zeit, WITA)",
+    "mapLink": "In Google Maps öffnen",
+    "responseNote": "Während der Arbeitszeiten antworten wir in der Regel innerhalb weniger Stunden."
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "heading": "Diese Seite existiert nicht",
+    "text": "Die Seite wurde bei der Erneuerung unserer Website möglicherweise verschoben.",
+    "back": "Zur Startseite"
+  }
+}

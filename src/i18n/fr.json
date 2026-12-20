@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "lang": "fr",
+    "name": "Français",
+    "dir": "ltr",
+    "ogLocale": "fr_FR"
+  },
+  "common": {
+    "brand": "Novma QC Independent Bali",
+    "brandShort": "Novma QC",
+    "tagline": "Contrôle qualité et inspection de chantier indépendants à Bali",
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "close": "Fermer",
+    "nav": {
+      "home": "Accueil",
+      "services": "Services",
+      "how": "Notre méthode",
+      "about": "À propos",
+      "gallery": "Galerie de chantiers",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "pricing": "Tarifs"
+    },
+    "ctaPrimary": "Obtenir un diagnostic gratuit de votre projet",
+    "ctaShort": "Consultation gratuite",
+    "ctaWhatsapp": "Écrire sur WhatsApp",
+    "ctaEmail": "Nous écrire",
+    "ctaCall": "Appeler",
+    "learnMore": "En savoir plus",
+    "allServices": "Tous les services",
+    "breadcrumbHome": "Accueil",
+    "waMessage": "Bonjour Novma QC, je souhaite un diagnostic gratuit des risques de mon projet de construction à Bali.",
+    "emailSubject": "Diagnostic gratuit de mon projet",
+    "emailBody": "Bonjour Novma QC,\n\nLocalisation du projet :\nType de bâtiment (villa, maison, guesthouse...) :\nÉtape actuelle (conception / pas commencé / en construction / finitions) :\nPlans ou contrat disponibles (oui/non) :\nMa principale préoccupation :\n\nMerci.",
+    "footer": {
+      "about": "Novma QC Independent Bali travaille pour les propriétaires et les investisseurs étrangers, jamais pour les entrepreneurs. Nous inspectons, vérifions et rapportons ce qui est réellement construit sur votre chantier, pour que vous décidiez sur la base de faits.",
+      "explore": "Explorer",
+      "servicesTitle": "Services",
+      "contactTitle": "Contact",
+      "languages": "Langues",
+      "rights": "Tous droits réservés."
+    },
+    "cta": {
+      "title": "Votre projet est-il sur la bonne voie ? Sachez-le avant que cela ne vous coûte cher.",
+      "text": "Envoyez-nous la localisation de votre projet, son étape actuelle et quelques photos ou plans. Sous un jour ouvré, vous recevez un premier avis gratuit sur les principaux risques et les points à vérifier. Sans engagement.",
+      "note": "Nous répondons en anglais. Les messages en français sont les bienvenus."
+    },
+    "testimonials": {
+      "title": "Ce que disent nos clients",
+      "sampleBadge": "Avis d'exemple : à remplacer par un vrai avis client avant la mise en ligne",
+      "items": [
+        {
+          "quote": "J'habite à Melbourne et je construisais une villa de trois chambres à Canggu. Les rapports hebdomadaires avec photos me montraient exactement ce qui se passait, et ils ont détecté un problème d'armatures avant le coulage de la dalle.",
+          "name": "Daniel R.",
+          "role": "Propriétaire de villa, Canggu"
+        },
+        {
+          "quote": "Leur revue des documents a révélé des lacunes dans notre contrat et dans les spécifications de la piscine. Corriger cela avant la signature nous a évité beaucoup de discussions avec l'entrepreneur.",
+          "name": "Sophie M.",
+          "role": "Investisseuse, Uluwatu"
+        },
+        {
+          "quote": "Clairs, honnêtes et indépendants. Ils nous ont dit ce qui était bien et ce qui ne l'était pas, avec photos et mesures, sans jamais prendre le parti de l'entrepreneur.",
+          "name": "Marco & Elena T.",
+          "role": "Propriétaires de guesthouse, Ubud"
+        }
+      ]
+    }
+  },
+  "home": {
+    "title": "Contrôle qualité et inspection de chantier indépendants à Bali",
+    "description": "Novma QC Independent Bali : inspection de chantier indépendante, contrôle qualité et représentation du maître d'ouvrage pour les investisseurs en villas à Bali. Rapports photo, aucun lien avec les entrepreneurs.",
+    "heroKicker": "Contrôle qualité indépendant à Bali",
+    "heroTitle": "Vos yeux sur le chantier à Bali, uniquement à votre service",
+    "heroText": "Nous inspectons la construction de votre villa ou de votre bien, la comparons aux plans et au contrat, et vous envoyons des rapports photo clairs, pour que les problèmes soient corrigés avant d'être noyés dans le béton.",
+    "heroSecondary": "Voir nos services",
+    "trust": [
+      "Indépendants des entrepreneurs et des promoteurs",
+      "Visites régulières et rapports photo datés",
+      "Rapports en anglais",
+      "Basés à Jimbaran, actifs dans tout Bali"
+    ],
+    "problemTitle": "Ce qui arrive quand personne ne contrôle l'entrepreneur",
+    "problemText": "Construire à Bali depuis l'étranger, c'est se fier aux rapports de l'entrepreneur lui-même. Sans contrôle indépendant, ces problèmes sont souvent découverts trop tard, quand les corriger implique de casser et de reconstruire.",
+    "problems": [
+      {
+        "title": "Matériaux non conformes",
+        "text": "Armatures plus fines, béton plus faible ou matériaux moins chers que prévu, cachés dans la structure."
+      },
+      {
+        "title": "Travaux non conformes aux plans",
+        "text": "Mauvaises dimensions, niveaux ou implantations, comme un escalier trop raide pour un usage quotidien."
+      },
+      {
+        "title": "Retards et dépassements de budget",
+        "text": "Avancements déclarés et demandes de paiement qui ne correspondent pas à la réalité du chantier."
+      },
+      {
+        "title": "Reprises coûteuses",
+        "text": "Un défaut découvert à la réception coûte bien plus cher à réparer qu'un défaut repéré pendant les travaux."
+      }
+    ],
+    "problemNote": "Des propriétaires à Bali partagent régulièrement ce genre d'histoires sur les réseaux sociaux. Le contrôle qualité indépendant permet d'éviter d'en faire partie.",
+    "servicesTitle": "Nos services",
+    "servicesText": "Choisissez le niveau de suivi adapté à votre projet, d'une visite d'audit à la gestion complète des travaux.",
+    "whyTitle": "Pourquoi les propriétaires choisissent Novma QC",
+    "stepsTitle": "Notre méthode",
+    "stepsText": "Un processus clair, du premier appel au rapport final.",
+    "galleryTitle": "Nos inspections récentes",
+    "galleryText": "De vraies photos des projets que nous suivons à Bali : contrôle des armatures, essais de béton, coffrages et finitions.",
+    "galleryLink": "Ouvrir la galerie"
+  },
+  "services": {
+    "title": "Services d'inspection et de contrôle qualité de chantier à Bali",
+    "description": "Inspection indépendante, gestion de travaux, revue de documents et audits de projet pour villas et projets immobiliers à Bali. Contrôle qualité côté propriétaire avec rapports photo.",
+    "heading": "Des services pour les propriétaires et les investisseurs",
+    "intro": "Chaque service est réalisé de votre côté de la table. Nous ne construisons pas, ne vendons pas de matériaux et ne touchons aucune commission des entrepreneurs : notre seul travail est de vous dire la vérité sur votre projet.",
+    "includedTitle": "Ce qui est inclus",
+    "forTitle": "Idéal pour",
+    "otherTitle": "Autres services",
+    "items": {
+      "independent-inspection": {
+        "name": "Inspecteur indépendant",
+        "title": "Inspecteur de chantier indépendant à Bali",
+        "description": "Inspections de chantier indépendantes à Bali. Nous vérifions la qualité d'exécution, les matériaux et la conformité aux plans pour les propriétaires et investisseurs, avec rapports photo.",
+        "short": "Des inspections régulières sur site qui vérifient la qualité, l'exécution et la conformité aux plans et spécifications approuvés.",
+        "intro": "Un inspecteur indépendant visite votre chantier selon un calendrier fixe et compare les travaux aux plans, aux spécifications et au contrat. Après chaque visite, vous recevez un rapport objectif avec photos, mesures et recommandations claires.",
+        "included": [
+          "Visites programmées, chaque semaine ou toutes les deux semaines",
+          "Contrôle des armatures, coffrages, béton, maçonnerie, étanchéité et finitions",
+          "Comparaison avec les plans et spécifications approuvés",
+          "Documentation photo datée de chaque étape clé",
+          "Rapport écrit avec problèmes, risques et actions recommandées",
+          "Suivi pour confirmer la correction des défauts"
+        ],
+        "for": "Les propriétaires et investisseurs qui ont un entrepreneur et veulent une preuve indépendante que le travail est bien fait.",
+        "price": "À partir de 550 USD / mois"
+      },
+      "construction-management": {
+        "name": "Gestion de travaux",
+        "title": "Gestion de travaux et représentant du propriétaire à Bali",
+        "description": "Représentant du propriétaire et gestion de travaux à Bali : nous coordonnons les entrepreneurs, suivons l'avancement, le planning et le budget, et défendons vos intérêts sur le chantier.",
+        "short": "Nous vous représentons sur le chantier, coordonnons l'entrepreneur et gardons avancement, qualité, délais et budget alignés sur vos objectifs.",
+        "intro": "Quand vous ne pouvez pas être à Bali, nous vous remplaçons. Nous coordonnons l'entrepreneur, les consultants et les fournisseurs, suivons les décisions et veillons à ce que l'avancement, la qualité, le planning et les paiements restent conformes à ce qui a été convenu.",
+        "included": [
+          "Représentation du propriétaire lors des réunions avec l'entrepreneur",
+          "Suivi de l'avancement par rapport au planning",
+          "Vérification des situations de travaux avant paiement",
+          "Inspections qualité à chaque étape critique",
+          "Analyse des demandes de modification et avenants",
+          "Rapports d'avancement réguliers et appels vidéo avec vous"
+        ],
+        "for": "Les propriétaires à l'étranger qui veulent une personne de confiance pour gérer la construction à leur place.",
+        "price": "À partir de 1 200 USD / mois"
+      },
+      "document-review": {
+        "name": "Revue de documents",
+        "title": "Revue des documents et contrats de construction à Bali",
+        "description": "Revue des plans, spécifications, métrés et contrats de construction à Bali. Identifiez les risques, lacunes et points flous avant de signer ou de construire.",
+        "short": "Nous analysons plans, spécifications, devis et contrats pour repérer risques, lacunes et points flous avant ou pendant les travaux.",
+        "intro": "Beaucoup de problèmes de chantier commencent sur le papier : un détail manquant, une spécification vague ou un contrat qui ne dit pas qui paie en cas de problème. Nous lisons vos documents avec l'œil d'un ingénieur et vous indiquons ce qu'il faut clarifier avant que cela ne devienne un litige.",
+        "included": [
+          "Revue des plans d'architecture et de structure",
+          "Revue des spécifications et du descriptif des matériaux",
+          "Contrôle du métré et des devis",
+          "Revue du contrat de construction du point de vue du propriétaire",
+          "Liste des risques, lacunes et questions pour l'entrepreneur",
+          "Appel pour vous présenter les conclusions"
+        ],
+        "for": "Les propriétaires avant de signer avec un entrepreneur, ou quand les coûts et le périmètre sont flous.",
+        "price": "À partir de 200 USD"
+      },
+      "project-audit": {
+        "name": "Audit de projet (1 ou 2 visites)",
+        "title": "Audit de projet de construction à Bali (1 ou 2 visites)",
+        "description": "Audit ponctuel de projet de construction à Bali : une ou deux visites pour évaluer la qualité, l'avancement et les risques, avec rapport écrit et recommandations d'expert.",
+        "short": "Une évaluation indépendante ciblée en une ou deux visites : qualité, avancement et risques, suivie de recommandations d'expert.",
+        "intro": "Vous ne savez pas si votre projet se passe bien ? Un audit vous donne un état des lieux honnête. En une ou deux visites, nous évaluons la qualité des travaux, comparons l'avancement au planning et aux paiements, et listons les risques sur lesquels agir.",
+        "included": [
+          "Une ou deux visites de notre inspecteur",
+          "Évaluation de la qualité des travaux visibles",
+          "Avancement comparé au planning et aux paiements effectués",
+          "Documentation photo des constats",
+          "Rapport d'audit écrit avec priorités",
+          "Recommandation sur les prochaines étapes"
+        ],
+        "for": "Les projets déjà en construction, les acheteurs d'un bien inachevé ou les propriétaires qui veulent un second avis.",
+        "price": "À partir de 250 USD"
+      }
+    },
+    "pricing": {
+      "title": "Tarifs",
+      "intro": "Des prix de départ clairs en dollars américains. Votre devis final dépend de la taille, de l'étape et de la localisation de votre projet et est confirmé par écrit avant de commencer.",
+      "colService": "Service",
+      "colPrice": "Prix",
+      "rows": [
+        {
+          "name": "Diagnostic gratuit du projet",
+          "detail": "Premier avis sur vos photos et documents sous un jour ouvré",
+          "price": "Gratuit"
+        },
+        {
+          "name": "Audit de projet, 1 visite",
+          "detail": "Villa de moins de 200 m²",
+          "price": "À partir de 250 USD"
+        },
+        {
+          "name": "Audit de projet, 1 visite",
+          "detail": "Villa de 200 à 400 m²",
+          "price": "À partir de 350 USD"
+        },
+        {
+          "name": "Audit de projet, 1 visite",
+          "detail": "Villa de luxe ou plus de 400 m²",
+          "price": "À partir de 550 USD"
+        },
+        {
+          "name": "Audit de projet, 2 visites",
+          "detail": "Prix d'une visite plus 50 %",
+          "price": "À partir de 375 USD"
+        },
+        {
+          "name": "Revue de documents",
+          "detail": "Plans, spécifications, devis et contrat",
+          "price": "À partir de 200 USD"
+        },
+        {
+          "name": "Inspecteur indépendant",
+          "detail": "1 visite par semaine, avec un rapport après chaque visite",
+          "price": "À partir de 550 USD / mois"
+        },
+        {
+          "name": "Inspecteur indépendant",
+          "detail": "2 visites par semaine, avec un rapport après chaque visite",
+          "price": "À partir de 950 USD / mois"
+        },
+        {
+          "name": "Gestion de travaux",
+          "detail": "Représentant du propriétaire, devis sur mesure",
+          "price": "À partir de 1 200 USD / mois"
+        }
+      ],
+      "notes": [
+        "Les prix indiqués sont des prix de départ. Le devis final dépend de la taille du bâtiment, de l'étape des travaux et de la localisation.",
+        "Supplément de déplacement de 25 USD par visite pour les chantiers à plus de 60 minutes de Jimbaran.",
+        "Paiement en trois étapes : 30 %, 60 % et 10 %."
+      ],
+      "priceLabel": "Prix"
+    }
+  },
+  "how": {
+    "title": "Comment fonctionne notre suivi de chantier",
+    "description": "Comment travaille Novma QC Independent Bali : consultation gratuite, choix de la formule, revue des documents, réunion de cadrage et suivi régulier du chantier avec rapports photo.",
+    "heading": "Notre méthode",
+    "intro": "Un processus clair et structuré qui vous donne une visibilité totale sur votre construction, de la première conversation au rapport final.",
+    "steps": [
+      {
+        "title": "Consultation gratuite",
+        "text": "Nous parlons de votre projet, de son étape actuelle et de vos inquiétudes, en ligne ou sur place. Vous recevez notre premier avis professionnel et une recommandation sur le niveau de suivi adapté."
+      },
+      {
+        "title": "Choix de la formule",
+        "text": "Vous choisissez le service et la fréquence des rapports selon la taille, la complexité et l'étape de votre projet. Périmètre, visites et format des rapports sont convenus par écrit."
+      },
+      {
+        "title": "Démarrage et documents",
+        "text": "Vous nous transmettez plans, spécifications, contrat et planning. Nous les étudions pour que chaque inspection se mesure à ce que vous avez réellement convenu."
+      },
+      {
+        "title": "Réunion de cadrage",
+        "text": "Nous fixons les priorités, ce qui sera contrôlé à chaque étape, la manière de signaler les problèmes et de communiquer avec vous et l'entrepreneur."
+      },
+      {
+        "title": "Suivi du chantier et rapports",
+        "text": "Notre inspecteur visite le chantier selon le calendrier. Après chaque visite, vous recevez un rapport structuré avec photos datées, constats et actions recommandées."
+      }
+    ],
+    "reportsTitle": "Ce que contient chaque rapport",
+    "reports": [
+      "Vue d'ensemble de l'état du projet",
+      "Évaluation de la qualité et de l'exécution",
+      "Point sur le budget et le planning",
+      "Risques et écarts identifiés",
+      "Documentation photo datée",
+      "Recommandations claires"
+    ],
+    "paymentTitle": "Paiement simple en trois étapes",
+    "paymentText": "Nos honoraires sont répartis en trois étapes pour protéger les deux parties.",
+    "payments": [
+      {
+        "pct": "30%",
+        "title": "Contrat de service",
+        "text": "À la signature. Couvre la coordination, la revue des documents, le plan de suivi et le calendrier d'inspection."
+      },
+      {
+        "pct": "60%",
+        "title": "Phase de suivi",
+        "text": "Pendant le suivi actif : inspections, évaluation de l'avancement, contrôles qualité et rapports."
+      },
+      {
+        "pct": "10%",
+        "title": "Étape finale",
+        "text": "À la fin du périmètre convenu, avec le rapport final, la synthèse d'évaluation et l'état final documenté."
+      }
+    ]
+  },
+  "about": {
+    "title": "À propos de Novma QC Independent Bali",
+    "description": "Novma QC Independent Bali est une société indépendante de contrôle qualité de construction basée à Jimbaran, Bali, fondée par Maruli Sembiring, au service des propriétaires et investisseurs étrangers.",
+    "heading": "Indépendants par principe",
+    "intro": "Novma QC Independent Bali accompagne les investisseurs étrangers et les propriétaires avec une supervision de projet indépendante, une assurance qualité et un suivi de chantier transparent. Nous comblons l'écart entre ce que vous attendez et ce qui est construit.",
+    "storyTitle": "Pourquoi nous existons",
+    "story": "Construire à Bali est un excellent investissement, mais gérer un entrepreneur depuis un autre pays est difficile. Les rapports viennent de l'entreprise qui fait les travaux, et les problèmes n'apparaissent souvent qu'à la réception. Nous avons créé Novma QC pour donner aux propriétaires une vision honnête et technique de leur projet, par quelqu'un qui n'a rien à cacher.",
+    "independenceTitle": "Ce qu'indépendant signifie pour nous",
+    "independence": [
+      "Nous ne sommes liés à aucun entrepreneur, promoteur ou fournisseur.",
+      "Nous ne touchons aucune commission ni frais d'apport de ceux que nous inspectons.",
+      "Nous sommes payés uniquement par vous, le propriétaire.",
+      "Nos rapports reposent sur des faits : photos, mesures et documents."
+    ],
+    "whyTitle": "Pourquoi nous choisir",
+    "why": [
+      {
+        "title": "Équipe qualifiée",
+        "text": "Des inspecteurs avec une formation en génie civil et une expérience de chantier sur des villas et projets résidentiels à Bali."
+      },
+      {
+        "title": "Vraiment indépendants",
+        "text": "Aucun lien avec les entrepreneurs ou promoteurs : nos constats sont objectifs."
+      },
+      {
+        "title": "Priorité à la qualité",
+        "text": "Nous contrôlons les détails qui comptent pour la durabilité : structure, étanchéité et finitions."
+      },
+      {
+        "title": "Tarifs clairs et justes",
+        "text": "Un périmètre et des honoraires convenus par écrit avant de commencer. Aucun coût caché."
+      },
+      {
+        "title": "Représentant du propriétaire",
+        "text": "Nous parlons en votre nom sur le chantier et assurons le suivi jusqu'à la correction des problèmes."
+      },
+      {
+        "title": "Adapté aux investisseurs",
+        "text": "Rapports en anglais, rédigés pour des propriétaires qui ne sont ni à Bali ni ingénieurs."
+      }
+    ],
+    "founderTitle": "Fondateur",
+    "founderName": "Maruli Sembiring",
+    "founderRole": "Fondateur, Novma QC Independent Bali",
+    "founderText": "Maruli a fondé Novma QC pour apporter un contrôle qualité honnête, du côté du propriétaire, à la construction à Bali. Il dirige l'équipe d'inspection et relit personnellement chaque rapport avant son envoi au client.",
+    "missionTitle": "Notre mission",
+    "mission": "Aider chaque propriétaire à Bali à construire en toute confiance, en rendant la qualité de construction visible, mesurable et indépendante."
+  },
+  "gallery": {
+    "title": "Galerie d'inspections de chantier à Bali",
+    "description": "Photos des inspections de Novma QC Independent Bali : contrôle des armatures, essais d'affaissement du béton, coffrages, maçonnerie et finitions sur des projets de villas à Bali.",
+    "heading": "Galerie de chantiers",
+    "intro": "De vraies photos des projets que nous inspectons à Bali. Voilà ce que nous contrôlons pour vous, visite après visite.",
+    "photos": {
+      "site-rebar-footing": "Inspecteur contrôlant les armatures de semelle par rapport aux plans",
+      "site-rebar-spacing": "Mesure de l'espacement des armatures",
+      "site-slump-test": "Essai d'affaissement du béton avant coulage",
+      "site-formwork-check": "Coffrage et armatures contrôlés par rapport au plan",
+      "site-checklist": "Liste de contrôle d'inspection sur site",
+      "site-excavation": "Inspecteur sur site pendant les terrassements",
+      "site-foundation": "Coffrage des fondations et attentes de poteaux",
+      "site-concrete-check": "Contrôle du béton frais avant coulage",
+      "site-concrete-pour": "Pompe à béton lors d'un coulage de nuit",
+      "site-rebar-joint": "Nœud d'armatures poutre-poteau",
+      "site-rebar-cage": "Assemblage d'une cage d'armatures",
+      "site-rebar-delivery": "Contrôle des armatures livrées sur site",
+      "site-rebar-bending": "Cintreuse d'armatures sur site",
+      "site-upper-floor-formwork": "Coffrage et étaiement de l'étage",
+      "site-structure": "Avancement de la structure d'une villa",
+      "site-drainage": "Caniveau de drainage et mur de clôture",
+      "site-wall-alignment": "Contrôle de l'alignement des murs avant finitions",
+      "site-wall-plastering": "Enduit mural à la règle",
+      "site-wall-plaster-finish": "Enduit de finition sur murs en blocs légers",
+      "site-plumbing-rough-in": "Réseaux de plomberie et support de vasque"
+    }
+  },
+  "faq": {
+    "title": "FAQ : inspection de chantier indépendante à Bali",
+    "description": "Réponses sur l'inspection de chantier indépendante à Bali : démarrage, coûts et paiement, rapports, indépendance vis-à-vis des entrepreneurs et intervention en cours de projet.",
+    "heading": "Questions fréquentes",
+    "intro": "Les réponses aux questions que les propriétaires et investisseurs nous posent le plus. Vous ne trouvez pas la vôtre ? Posez-la-nous sur WhatsApp.",
+    "items": [
+      {
+        "q": "Que fait Novma QC Independent Bali ?",
+        "a": "Nous assurons un suivi de chantier indépendant et une vérification de projet pour le compte des propriétaires et investisseurs. Nous examinons les documents, l'avancement, la qualité d'exécution, le respect du budget et du planning grâce à des inspections régulières et des rapports factuels. Nous ne construisons pas : nous vérifions ce qui est construit."
+      },
+      {
+        "q": "Êtes-vous liés à des entrepreneurs ou promoteurs ?",
+        "a": "Non. Nous sommes un tiers indépendant. Nous n'avons aucun lien avec les entrepreneurs, promoteurs ou fournisseurs de votre projet et ne touchons aucune commission de leur part. Vous êtes notre seul client sur votre projet."
+      },
+      {
+        "q": "Comment commence la collaboration ?",
+        "a": "Par une consultation gratuite. Envoyez-nous la localisation, l'étape du projet et quelques photos ou plans par WhatsApp ou e-mail. Nous recommandons ensuite une formule, examinons vos documents, organisons une réunion de cadrage et démarrons le suivi du chantier."
+      },
+      {
+        "q": "Mon projet a déjà commencé. Pouvez-vous encore aider ?",
+        "a": "Oui. Beaucoup de clients nous contactent en cours de travaux. Un audit d'une ou deux visites est souvent la meilleure première étape : il montre où en est le projet et ce qui demande une attention immédiate."
+      },
+      {
+        "q": "Votre intervention va-t-elle ralentir les travaux ?",
+        "a": "Non. Nous ne dirigeons ni n'arrêtons le travail de l'entrepreneur. Nous inspectons périodiquement et rapportons objectivement. Détecter les problèmes tôt évite généralement retards et reprises coûteuses."
+      },
+      {
+        "q": "J'habite à l'étranger. Comment suivre mon projet ?",
+        "a": "Grâce à nos rapports écrits avec photos datées après chaque visite, et à des appels vidéo si nécessaire. Nos rapports sont rédigés en anglais pour des propriétaires qui ne sont pas ingénieurs."
+      },
+      {
+        "q": "Que contiennent les rapports ?",
+        "a": "Une vue d'ensemble de l'état du projet, une évaluation de la qualité et de l'exécution, un point budget et planning, les risques et écarts identifiés, des photos datées et des recommandations claires."
+      },
+      {
+        "q": "Comment se déroule le paiement ?",
+        "a": "En trois étapes : 30 % à la signature du contrat de service, 60 % pendant la phase de suivi et 10 % à l'étape finale avec le rapport final."
+      },
+      {
+        "q": "Puis-je changer de formule plus tard ?",
+        "a": "Oui. Si le périmètre, le planning ou le niveau de suivi souhaité évolue, nous ajustons la formule avec vous."
+      },
+      {
+        "q": "Quelles zones de Bali couvrez-vous ?",
+        "a": "Nous sommes basés à Jimbaran et intervenons dans tout Bali, notamment à Uluwatu, Jimbaran, Canggu, Seminyak, Denpasar, Sanur, Ubud et Tabanan. Contactez-nous pour d'autres localisations."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contacter Novma QC Independent Bali",
+    "description": "Contactez Novma QC Independent Bali pour un diagnostic gratuit de votre projet. WhatsApp +62 851 6302 7667, office@qcindependentbali.com, Jimbaran, Bali.",
+    "heading": "Obtenez un diagnostic gratuit de votre projet",
+    "intro": "Le moyen le plus rapide de nous joindre est WhatsApp. Parlez-nous de votre projet : nous répondons sous un jour ouvré avec un premier avis et les prochaines étapes.",
+    "sendTitle": "Pour une réponse utile, merci d'envoyer",
+    "send": [
+      "La localisation du projet à Bali",
+      "Le type de bâtiment et sa taille (villa, maison, guesthouse...)",
+      "L'étape actuelle : conception, pas commencé, en construction ou finitions",
+      "Quelques photos du chantier, plans ou le contrat si vous les avez",
+      "Votre principale préoccupation"
+    ],
+    "channelsTitle": "Nous joindre directement",
+    "whatsappLabel": "WhatsApp",
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "addressLabel": "Bureau",
+    "hoursLabel": "Horaires",
+    "hours": "Du lundi au samedi, de 8 h à 17 h (heure de Bali, WITA)",
+    "mapLink": "Ouvrir dans Google Maps",
+    "responseNote": "Nous répondons généralement en quelques heures pendant les horaires de bureau."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "heading": "Cette page n'existe pas",
+    "text": "La page a peut-être été déplacée lors du renouvellement de notre site.",
+    "back": "Aller à l'accueil"
+  }
+}
