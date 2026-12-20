@@ -1,0 +1,203 @@
+{
+"handshake": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 0.666875
+},
+"hero-villa": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 1.0
+},
+"site-checklist": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"site-concrete-check": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-concrete-pour": {
+"w": [
+480,
+960,
+1280
+],
+"ratio": 0.75
+},
+"site-drainage": {
+"w": [
+480,
+960,
+1280
+],
+"ratio": 1.33359375
+},
+"site-excavation": {
+"w": [
+480,
+960,
+1280
+],
+"ratio": 1.33359375
+},
+"site-formwork-check": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"site-foundation": {
+"w": [
+480,
+960,
+1280
+],
+"ratio": 1.33359375
+},
+"site-plumbing-rough-in": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"site-rebar-bending": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-rebar-cage": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"site-rebar-delivery": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-rebar-footing": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-rebar-joint": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"site-rebar-spacing": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-slump-test": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-structure": {
+"w": [
+480,
+960,
+1280
+],
+"ratio": 1.33359375
+},
+"site-upper-floor-formwork": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-wall-alignment": {
+"w": [
+480,
+648
+],
+"ratio": 1.325
+},
+"site-wall-plaster-finish": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"site-wall-plastering": {
+"w": [
+480,
+612
+],
+"ratio": 1.4020833333333333
+},
+"svc-audit": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 0.666875
+},
+"svc-documents": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 1.333125
+},
+"svc-inspection": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 0.664375
+},
+"svc-management": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 0.666875
+},
+"villa-pool": {
+"w": [
+480,
+960,
+1600
+],
+"ratio": 0.6675
+}
+}

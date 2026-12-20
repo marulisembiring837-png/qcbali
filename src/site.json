@@ -1,0 +1,24 @@
+{
+  "domain": "https://qcindependentbali.com",
+  "defaultLang": "en",
+  "phone": "+62 851 6302 7667",
+  "phoneE164": "+6285163027667",
+  "whatsapp": "6285163027667",
+  "emailUser": "office",
+  "emailDomain": "qcindependentbali.com",
+  "address": {
+    "street": "Jl. Raya Uluwatu II, Gang Bukit Hijau IV",
+    "locality": "Jimbaran, Kuta Selatan",
+    "region": "Badung, Bali",
+    "postalCode": "80361",
+    "country": "ID",
+    "countryName": "Indonesia"
+  },
+  "geoQuery": "Jl. Raya Uluwatu II, Gang Bukit Hijau IV, Jimbaran, Kuta Selatan, Badung, Bali 80361",
+  "openingHours": ["Mo-Sa 08:00-17:00"],
+  "founder": "Maruli Sembiring",
+  "sameAs": [],
+  "facebookPixel": "",
+  "testimonialsAreSamples": true,
+  "languageOrder": ["en", "fr", "de", "nl", "it", "es", "pt", "ru", "uk", "ar", "zh", "ja"]
+}
