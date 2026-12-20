@@ -26,3 +26,9 @@ node src/build.mjs --preview  # preview build into preview/ (links end in index.
 ## Photo credits
 
 Project photos: Novma QC. Stock photos from Unsplash (free licence): hero villa, rebar inspection, team reviewing plans, blueprints, tablet review, handshake, villa with pool.
+
+## Going live (Hostinger)
+
+1. Changes are merged into `main`.
+2. GitHub Actions (`.github/workflows/deploy.yml`) builds the site and pushes the finished files to the `deploy` branch.
+3. Hostinger hPanel > Git is connected to this repository, branch `deploy`, folder `public_html`, with auto deployment: the Hostinger webhook URL is added in GitHub > Settings > Webhooks. Every update goes live within a minute or two.

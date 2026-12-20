@@ -1,0 +1,46 @@
+# Builds the site and puts the finished files on the "deploy" branch.
+# Hostinger (hPanel > Git) pulls the "deploy" branch into public_html.
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build
+        run: node src/build.mjs
+      - name: Publish to deploy branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          mkdir -p ../site && cd ../site
+          if git ls-remote --exit-code --heads "$REMOTE" deploy >/dev/null; then
+            git clone --branch deploy --single-branch "$REMOTE" .
+          else
+            git init -b deploy
+          fi
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a "$GITHUB_WORKSPACE/public/." .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Deploy ${GITHUB_SHA::7}"
+          git push "$REMOTE" deploy
